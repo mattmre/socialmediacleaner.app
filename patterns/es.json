@@ -1,0 +1,367 @@
+{
+  "language": "Spanish",
+  "code": "es",
+  "requires_tokenization": false,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "\\bhijo\\s*de\\s*put[a@]\\b",
+          "severity": "high",
+          "description": "Hijo de puta - son of a bitch"
+        },
+        {
+          "pattern": "\\bput[a@]+s?\\b",
+          "severity": "medium",
+          "description": "Puta - whore/bitch"
+        },
+        {
+          "pattern": "\\bput[o0]+s?\\b",
+          "severity": "medium",
+          "description": "Puto - male insult"
+        },
+        {
+          "pattern": "\\bmierda+s?\\b",
+          "severity": "medium",
+          "description": "Mierda - shit"
+        },
+        {
+          "pattern": "\\bjoder+\\b",
+          "severity": "medium",
+          "description": "Joder - fuck (Spain)"
+        },
+        {
+          "pattern": "\\bcojones+\\b",
+          "severity": "low",
+          "description": "Cojones - balls"
+        },
+        {
+          "pattern": "\\bco[ñn]o+s?\\b",
+          "severity": "medium",
+          "description": "Coño - cunt (Spain)"
+        },
+        {
+          "pattern": "\\bcabr[o0]n(?:es|a|as)?\\b",
+          "severity": "medium",
+          "description": "Cabron - bastard"
+        },
+        {
+          "pattern": "\\bchinga(?:r|da|do|tu\\s*madre)?\\b",
+          "severity": "high",
+          "description": "Chingar - fuck (Mexico)"
+        },
+        {
+          "pattern": "\\bpendej[oa]+s?\\b",
+          "severity": "medium",
+          "description": "Pendejo - idiot"
+        },
+        {
+          "pattern": "\\bverga+s?\\b",
+          "severity": "medium",
+          "description": "Verga - dick"
+        },
+        {
+          "pattern": "\\bculo+s?\\b",
+          "severity": "low",
+          "description": "Culo - ass"
+        },
+        {
+          "pattern": "\\bgilipolla+s?\\b",
+          "severity": "medium",
+          "description": "Gilipollas - asshole (Spain)"
+        },
+        {
+          "pattern": "\\bcarajo+s?\\b",
+          "severity": "low",
+          "description": "Carajo - damn"
+        },
+        {
+          "pattern": "\\bhostia+s?\\b",
+          "severity": "low",
+          "description": "Hostia - blasphemy (Spain)"
+        },
+        {
+          "pattern": "\\bla\\s*concha\\s*de\\s*tu\\s*madre\\b",
+          "severity": "high",
+          "description": "Argentine vulgar insult"
+        },
+        {
+          "pattern": "\\bbolud[oa]+s?\\b",
+          "severity": "low",
+          "description": "Boludo - idiot (Argentina)"
+        },
+        {
+          "pattern": "\\bpinche+s?\\b",
+          "severity": "medium",
+          "description": "Pinche - fucking (Mexico adj)"
+        },
+        {
+          "pattern": "\\bme\\s*cago\\s*en\\b",
+          "severity": "medium",
+          "description": "Me cago en - I shit on"
+        },
+        {
+          "pattern": "\\bmam[oó]n(?:es)?\\b",
+          "severity": "medium",
+          "description": "Mamon - jerk"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "\\bmaric[o0]n(?:es)?\\b",
+          "severity": "high",
+          "description": "Maricon - anti-gay slur"
+        },
+        {
+          "pattern": "\\bmarica+s?\\b",
+          "severity": "high",
+          "description": "Marica - anti-gay slur"
+        },
+        {
+          "pattern": "\\bjoto+s?\\b",
+          "severity": "high",
+          "description": "Joto - anti-gay (Mexico)"
+        },
+        {
+          "pattern": "\\bsudaca+s?\\b",
+          "severity": "high",
+          "description": "Sudaca - anti-South American (Spain)"
+        },
+        {
+          "pattern": "\\bmoro+s?\\s*de\\s*mierda\\b",
+          "severity": "high",
+          "description": "Anti-Muslim insult"
+        },
+        {
+          "pattern": "\\bgitano+s?\\b(?=.*\\b(?:rob|mierda|fuera|odio|rata))",
+          "severity": "high",
+          "description": "Gitano in derogatory context"
+        },
+        {
+          "pattern": "\\bnegr[oa]\\s*de\\s*mierda\\b",
+          "severity": "high",
+          "description": "Racist insult against Black people"
+        },
+        {
+          "pattern": "\\bindio\\s*(?:de\\s*mierda|ignorante|sucio)\\b",
+          "severity": "high",
+          "description": "Anti-indigenous slur"
+        },
+        {
+          "pattern": "\\bnaco+s?\\b(?=.*\\b(?:pinche|mierda|pobre))",
+          "severity": "medium",
+          "description": "Naco - classist slur (Mexico)"
+        },
+        {
+          "pattern": "\\bmachorra+s?\\b",
+          "severity": "high",
+          "description": "Machorra - anti-lesbian slur"
+        },
+        {
+          "pattern": "\\btravelo+s?\\b",
+          "severity": "high",
+          "description": "Travelo - anti-trans slur"
+        },
+        {
+          "pattern": "\\bsubnormal(?:es)?\\b",
+          "severity": "medium",
+          "description": "Subnormal - ableist slur"
+        },
+        {
+          "pattern": "\\bmongol(?:ito)?s?\\b(?!ia)",
+          "severity": "high",
+          "description": "Mongolito - ableist slur"
+        },
+        {
+          "pattern": "\\bchino+s?\\s*de\\s*mierda\\b",
+          "severity": "high",
+          "description": "Anti-Chinese insult"
+        },
+        {
+          "pattern": "\\bjud[ií]o+s?\\s*(?:de\\s*mierda|avar[oa])\\b",
+          "severity": "high",
+          "description": "Antisemitic insult"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "\\b14[\\s/\\-]*88\\b",
+          "severity": "high",
+          "description": "1488 white supremacist code"
+        },
+        {
+          "pattern": "\\bgran\\s*reemplazo\\b",
+          "severity": "high",
+          "description": "Great replacement in Spanish"
+        },
+        {
+          "pattern": "\\bgenocidio\\s*blanco\\b",
+          "severity": "high",
+          "description": "White genocide in Spanish"
+        },
+        {
+          "pattern": "\\braza\\s*(?:superior|pura|blanca)\\b",
+          "severity": "high",
+          "description": "Master/pure/white race"
+        },
+        {
+          "pattern": "\\bsieg\\s*heil\\b",
+          "severity": "high",
+          "description": "Sieg heil Nazi salute"
+        },
+        {
+          "pattern": "\\bheil\\s*hitler\\b",
+          "severity": "high",
+          "description": "Heil Hitler"
+        },
+        {
+          "pattern": "\\bfuera\\s*(?:moros|negros|inmigrantes|extranjeros)\\b",
+          "severity": "high",
+          "description": "Xenophobic expulsion calls"
+        },
+        {
+          "pattern": "\\binvasi[oó]n\\s*(?:musulmana|isl[aá]mica|migratoria)\\b",
+          "severity": "high",
+          "description": "Anti-immigrant invasion rhetoric"
+        },
+        {
+          "pattern": "\\breconquista\\b(?=.*\\b(?:islam|moro|muslim|europa))",
+          "severity": "high",
+          "description": "Reconquista in anti-Muslim context"
+        },
+        {
+          "pattern": "\\(\\(\\([^)]+\\)\\)\\)",
+          "severity": "high",
+          "description": "Triple parentheses antisemitic"
+        },
+        {
+          "pattern": "\\bsoluci[oó]n\\s*final\\b",
+          "severity": "high",
+          "description": "Final solution in Spanish"
+        },
+        {
+          "pattern": "\\blimpieza\\s*[eé]tnica\\b",
+          "severity": "high",
+          "description": "Ethnic cleansing in Spanish"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "\\bviol(?:ar|aci[oó]n|ador)\\b",
+          "severity": "high",
+          "description": "Rape and variants"
+        },
+        {
+          "pattern": "\\bpederasta+s?\\b",
+          "severity": "high",
+          "description": "Pedophile"
+        },
+        {
+          "pattern": "\\bzorra+s?\\b",
+          "severity": "medium",
+          "description": "Zorra - slut"
+        },
+        {
+          "pattern": "\\bramera+s?\\b",
+          "severity": "medium",
+          "description": "Ramera - whore"
+        },
+        {
+          "pattern": "\\bfollar\\b",
+          "severity": "medium",
+          "description": "Follar - to fuck (Spain)"
+        },
+        {
+          "pattern": "\\bpolla+s?\\b",
+          "severity": "medium",
+          "description": "Polla - dick (Spain)"
+        },
+        {
+          "pattern": "\\bmamada+s?\\b(?=.*\\b(?:hacer|dar|rica))",
+          "severity": "medium",
+          "description": "Mamada - blowjob"
+        },
+        {
+          "pattern": "\\bincesto\\b",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "\\bnecrofilia\\b",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "\\bzoofilia\\b",
+          "severity": "high",
+          "description": "Zoophilia"
+        },
+        {
+          "pattern": "\\bcorrerse\\b",
+          "severity": "medium",
+          "description": "Correrse - to cum"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "\\bholocausto\\b(?=.*\\b(?:chiste|broma|jaja|mentira|nunca|falso))",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "\\bhitler\\b(?=.*\\b(?:raz[oó]n|ten[ií]a|h[eé]roe|bien|basado))",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "\\bsuic[ií]date\\b",
+          "severity": "high",
+          "description": "Kill yourself"
+        },
+        {
+          "pattern": "\\bm[aá]tate\\b",
+          "severity": "high",
+          "description": "Kill yourself"
+        },
+        {
+          "pattern": "\\bcu[eé]lgate\\b",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "\\bc[aá]mara\\s*de\\s*gas\\b(?=.*\\b(?:chiste|meter|mandar|jaja))",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "\\besclavitud\\b(?=.*\\b(?:chiste|gracioso|volver))",
+          "severity": "high",
+          "description": "Slavery jokes"
+        },
+        {
+          "pattern": "\\bgenocidio\\b(?=.*\\b(?:chiste|gracioso|jaja|basado|merec))",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "\\btoma\\s*(?:veneno|lej[ií]a|cloro)\\b",
+          "severity": "high",
+          "description": "Drink poison/bleach"
+        },
+        {
+          "pattern": "\\btiroteo\\s*escolar\\b(?=.*\\b(?:chiste|gracioso|jaja))",
+          "severity": "high",
+          "description": "School shooting jokes"
+        }
+      ]
+    }
+  }
+}

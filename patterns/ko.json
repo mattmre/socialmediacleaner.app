@@ -1,0 +1,337 @@
+{
+  "language": "Korean",
+  "code": "ko",
+  "requires_tokenization": true,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "씨발|시발|씹",
+          "severity": "high",
+          "description": "Ssibal - fuck"
+        },
+        {
+          "pattern": "개새끼",
+          "severity": "high",
+          "description": "Gaesaekki - son of a bitch"
+        },
+        {
+          "pattern": "병신",
+          "severity": "high",
+          "description": "Byeongsin - cripple/idiot"
+        },
+        {
+          "pattern": "지랄",
+          "severity": "medium",
+          "description": "Jiral - bullshit/crazy"
+        },
+        {
+          "pattern": "미친(?:놈|년)",
+          "severity": "medium",
+          "description": "Michinnnom/nyeon - crazy bastard/bitch"
+        },
+        {
+          "pattern": "좆|좃",
+          "severity": "high",
+          "description": "Jot - dick"
+        },
+        {
+          "pattern": "보지",
+          "severity": "high",
+          "description": "Boji - pussy"
+        },
+        {
+          "pattern": "꺼져",
+          "severity": "medium",
+          "description": "Kkeojyeo - get lost"
+        },
+        {
+          "pattern": "닥쳐",
+          "severity": "medium",
+          "description": "Dakchyeo - shut up"
+        },
+        {
+          "pattern": "또라이",
+          "severity": "medium",
+          "description": "Ttorai - crazy person"
+        },
+        {
+          "pattern": "멍청이",
+          "severity": "low",
+          "description": "Meongcheongi - fool"
+        },
+        {
+          "pattern": "바보",
+          "severity": "low",
+          "description": "Babo - fool"
+        },
+        {
+          "pattern": "찐따",
+          "severity": "medium",
+          "description": "Jjindda - loser"
+        },
+        {
+          "pattern": "개(?:같은|돼지|년|놈)",
+          "severity": "high",
+          "description": "Gae- dog prefix insults"
+        },
+        {
+          "pattern": "엿먹어",
+          "severity": "medium",
+          "description": "Yeotmeogeo - fuck off"
+        },
+        {
+          "pattern": "썅",
+          "severity": "medium",
+          "description": "Syang - shit/damn"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "니그로|니거",
+          "severity": "high",
+          "description": "N-word transliterations"
+        },
+        {
+          "pattern": "흑형(?=.*(?:씨발|병신|꺼져))",
+          "severity": "high",
+          "description": "Black bro in derogatory context"
+        },
+        {
+          "pattern": "짱깨|짱꼴라",
+          "severity": "high",
+          "description": "Jjanggae - anti-Chinese slur"
+        },
+        {
+          "pattern": "쪽바리",
+          "severity": "high",
+          "description": "Jjokbari - anti-Japanese slur"
+        },
+        {
+          "pattern": "빨갱이",
+          "severity": "medium",
+          "description": "Ppalgaengi - commie (derogatory)"
+        },
+        {
+          "pattern": "게이(?=.*(?:씨발|죽|병신|꺼져))",
+          "severity": "high",
+          "description": "Gay in hateful context"
+        },
+        {
+          "pattern": "호모(?=.*(?:씨발|죽|병신))",
+          "severity": "high",
+          "description": "Homo in hateful context"
+        },
+        {
+          "pattern": "레즈(?=.*(?:씨발|죽|병신|역겨))",
+          "severity": "high",
+          "description": "Lez in hateful context"
+        },
+        {
+          "pattern": "트랜스(?=.*(?:씨발|죽|병신|역겨))",
+          "severity": "high",
+          "description": "Trans in hateful context"
+        },
+        {
+          "pattern": "장애인(?=.*(?:씨발|죽|병신|꺼져))",
+          "severity": "high",
+          "description": "Disabled in hateful context"
+        },
+        {
+          "pattern": "느금마",
+          "severity": "high",
+          "description": "Neugeumma - your mom (vulgar)"
+        },
+        {
+          "pattern": "한남충|한녀충",
+          "severity": "high",
+          "description": "Korean man/woman bug - gendered slurs"
+        },
+        {
+          "pattern": "맘충",
+          "severity": "medium",
+          "description": "Mamchung - mom bug (anti-mother)"
+        },
+        {
+          "pattern": "김치녀",
+          "severity": "medium",
+          "description": "Kimchi girl - misogynistic slur"
+        },
+        {
+          "pattern": "된장녀",
+          "severity": "medium",
+          "description": "Doenjang girl - materialistic woman slur"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "14[\\s/\\-]*88",
+          "severity": "high",
+          "description": "1488 code"
+        },
+        {
+          "pattern": "백인우월",
+          "severity": "high",
+          "description": "White supremacy"
+        },
+        {
+          "pattern": "민족청소",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "최종해결",
+          "severity": "high",
+          "description": "Final solution"
+        },
+        {
+          "pattern": "유대인.*음모",
+          "severity": "high",
+          "description": "Jewish conspiracy"
+        },
+        {
+          "pattern": "대체출산|인구대체",
+          "severity": "high",
+          "description": "Population replacement"
+        },
+        {
+          "pattern": "하일\\s*히틀러",
+          "severity": "high",
+          "description": "Heil Hitler"
+        },
+        {
+          "pattern": "지크\\s*하일",
+          "severity": "high",
+          "description": "Sieg heil"
+        },
+        {
+          "pattern": "일베",
+          "severity": "medium",
+          "description": "Ilbe - Korean far-right community"
+        },
+        {
+          "pattern": "민주화.*보상",
+          "severity": "medium",
+          "description": "Democratization compensation mockery"
+        },
+        {
+          "pattern": "홍어",
+          "severity": "medium",
+          "description": "Hongeo - political slur for Jeolla people"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "강간",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "소아성애|아동성범죄",
+          "severity": "high",
+          "description": "Pedophilia"
+        },
+        {
+          "pattern": "창녀|갈보",
+          "severity": "medium",
+          "description": "Whore"
+        },
+        {
+          "pattern": "걸레",
+          "severity": "medium",
+          "description": "Geollae - slut"
+        },
+        {
+          "pattern": "섹스",
+          "severity": "low",
+          "description": "Sex"
+        },
+        {
+          "pattern": "자위",
+          "severity": "low",
+          "description": "Masturbation"
+        },
+        {
+          "pattern": "근친상간",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "시간|시체성애",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "수간",
+          "severity": "high",
+          "description": "Bestiality"
+        },
+        {
+          "pattern": "펠라치오",
+          "severity": "medium",
+          "description": "Fellatio"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "홀로코스트.*(?:농담|웃|거짓|없었)",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "히틀러.*(?:옳|영웅|위대|해야)",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "자살해",
+          "severity": "high",
+          "description": "Kill yourself"
+        },
+        {
+          "pattern": "목매달아",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "가스실.*(?:농담|웃|넣|보내)",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "학살.*(?:농담|웃긴|ㅋㅋ)",
+          "severity": "high",
+          "description": "Massacre jokes"
+        },
+        {
+          "pattern": "세월호.*(?:농담|웃|ㅋㅋ)",
+          "severity": "high",
+          "description": "Sewol ferry disaster jokes"
+        },
+        {
+          "pattern": "5\\.18.*(?:폭동|거짓|없었)",
+          "severity": "high",
+          "description": "Gwangju massacre denial"
+        },
+        {
+          "pattern": "표백제.*마셔",
+          "severity": "high",
+          "description": "Drink bleach"
+        },
+        {
+          "pattern": "총기난사.*(?:농담|웃|ㅋㅋ)",
+          "severity": "high",
+          "description": "Mass shooting jokes"
+        }
+      ]
+    }
+  }
+}

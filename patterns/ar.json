@@ -1,0 +1,322 @@
+{
+  "language": "Arabic",
+  "code": "ar",
+  "requires_tokenization": false,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "كس\\s*أمك",
+          "severity": "high",
+          "description": "Kuss ummak - your mother's pussy"
+        },
+        {
+          "pattern": "كس\\s*اختك",
+          "severity": "high",
+          "description": "Kuss ukhtak - your sister's pussy"
+        },
+        {
+          "pattern": "ابن\\s*(?:الكلب|الحرام|الشرموطة)",
+          "severity": "high",
+          "description": "Son of dog/bastard/whore"
+        },
+        {
+          "pattern": "يلعن\\s*(?:أبوك|أمك|دينك)",
+          "severity": "high",
+          "description": "Curse your father/mother/religion"
+        },
+        {
+          "pattern": "شرموطة|شرموط",
+          "severity": "high",
+          "description": "Sharmuta - whore"
+        },
+        {
+          "pattern": "عرص|عرصة",
+          "severity": "medium",
+          "description": "Ars - pimp"
+        },
+        {
+          "pattern": "زبال[ةه]",
+          "severity": "medium",
+          "description": "Zubala - garbage person"
+        },
+        {
+          "pattern": "خرا|خرة",
+          "severity": "medium",
+          "description": "Khara - shit"
+        },
+        {
+          "pattern": "طيز|طيزك",
+          "severity": "medium",
+          "description": "Teez - ass"
+        },
+        {
+          "pattern": "زب|زبي",
+          "severity": "medium",
+          "description": "Zub - dick"
+        },
+        {
+          "pattern": "كلب|يا\\s*كلب",
+          "severity": "medium",
+          "description": "Kalb - dog (insult)"
+        },
+        {
+          "pattern": "حمار|يا\\s*حمار",
+          "severity": "low",
+          "description": "Himar - donkey (insult)"
+        },
+        {
+          "pattern": "منيوك|منيوكة",
+          "severity": "high",
+          "description": "Manyouk - fucked (passive)"
+        },
+        {
+          "pattern": "عاهرة",
+          "severity": "medium",
+          "description": "Ahira - prostitute"
+        },
+        {
+          "pattern": "أيري\\s*فيك",
+          "severity": "high",
+          "description": "Airi feek - my dick in you"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "عبد|عبيد",
+          "severity": "high",
+          "description": "Abd/abeed - slave (anti-Black)"
+        },
+        {
+          "pattern": "زنجي",
+          "severity": "high",
+          "description": "Zanji - anti-Black slur"
+        },
+        {
+          "pattern": "يهودي\\s*(?:قذر|نجس|ملعون)",
+          "severity": "high",
+          "description": "Dirty/cursed Jew"
+        },
+        {
+          "pattern": "صهيوني\\s*(?:كلب|خنزير|قذر)",
+          "severity": "high",
+          "description": "Zionist dog/pig/dirty"
+        },
+        {
+          "pattern": "كافر|كفار",
+          "severity": "medium",
+          "description": "Kafir - infidel (context dependent)"
+        },
+        {
+          "pattern": "لوطي|لواط",
+          "severity": "high",
+          "description": "Luti - anti-gay (Lot reference)"
+        },
+        {
+          "pattern": "شاذ|شذوذ",
+          "severity": "high",
+          "description": "Shadh - deviant (anti-LGBT)"
+        },
+        {
+          "pattern": "مخنث",
+          "severity": "high",
+          "description": "Mukhanath - effeminate (anti-gay/trans)"
+        },
+        {
+          "pattern": "خنيث",
+          "severity": "high",
+          "description": "Khunaith - hermaphrodite (slur)"
+        },
+        {
+          "pattern": "رافضي|روافض",
+          "severity": "high",
+          "description": "Rafidhi - anti-Shia slur"
+        },
+        {
+          "pattern": "نصيري|نصيرية",
+          "severity": "high",
+          "description": "Nusayri - anti-Alawite slur"
+        },
+        {
+          "pattern": "وهابي(?=.*(?:إرهاب|تطرف|كلب))",
+          "severity": "high",
+          "description": "Wahhabi in hateful context"
+        },
+        {
+          "pattern": "مجوسي(?=.*(?:كلب|قذر|نجس))",
+          "severity": "high",
+          "description": "Majusi - fire worshipper slur"
+        },
+        {
+          "pattern": "معاق\\s*(?:عقلي|ذهني)",
+          "severity": "medium",
+          "description": "Mentally disabled as insult"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "14[\\s/\\-]*88",
+          "severity": "high",
+          "description": "1488 code"
+        },
+        {
+          "pattern": "بروتوكولات.*صهيون",
+          "severity": "high",
+          "description": "Protocols of Zion"
+        },
+        {
+          "pattern": "المؤامرة\\s*اليهودية",
+          "severity": "high",
+          "description": "Jewish conspiracy"
+        },
+        {
+          "pattern": "الحل\\s*النهائي",
+          "severity": "high",
+          "description": "Final solution"
+        },
+        {
+          "pattern": "التطهير\\s*العرقي",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "إبادة\\s*جماعية",
+          "severity": "high",
+          "description": "Genocide"
+        },
+        {
+          "pattern": "الاستبدال\\s*الكبير",
+          "severity": "high",
+          "description": "Great replacement"
+        },
+        {
+          "pattern": "هتلر.*(?:بطل|صح|عظيم)",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "المحرقة.*(?:كذب|خرافة|مبالغ)",
+          "severity": "high",
+          "description": "Holocaust denial"
+        },
+        {
+          "pattern": "خيبر.*يهود",
+          "severity": "high",
+          "description": "Khaybar chant antisemitic"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "اغتصاب|اغتصب",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "تحرش\\s*(?:جنسي|بالأطفال)",
+          "severity": "high",
+          "description": "Sexual harassment/child abuse"
+        },
+        {
+          "pattern": "شرموطة|قحبة",
+          "severity": "medium",
+          "description": "Whore"
+        },
+        {
+          "pattern": "نيك|ينيك|نيكني",
+          "severity": "high",
+          "description": "Fuck"
+        },
+        {
+          "pattern": "سحاق",
+          "severity": "medium",
+          "description": "Lesbianism"
+        },
+        {
+          "pattern": "لواط",
+          "severity": "medium",
+          "description": "Sodomy"
+        },
+        {
+          "pattern": "زنا\\s*المحارم",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "استمناء",
+          "severity": "low",
+          "description": "Masturbation"
+        },
+        {
+          "pattern": "مص",
+          "severity": "medium",
+          "description": "Suck"
+        },
+        {
+          "pattern": "بيدوفيليا",
+          "severity": "high",
+          "description": "Pedophilia transliteration"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "المحرقة.*(?:نكتة|مضحك|هاها|كذب|ما\\s*صارت)",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "هتلر.*(?:صح|بطل|عظيم|كان\\s*لازم)",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "انتحر|اقتل\\s*نفسك",
+          "severity": "high",
+          "description": "Kill yourself"
+        },
+        {
+          "pattern": "اشنق\\s*نفسك",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "غرفة\\s*الغاز.*(?:نكتة|مضحك|حط)",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "إبادة.*(?:نكتة|مضحك|يستاهل)",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "اشرب\\s*(?:سم|مبيض|كلور)",
+          "severity": "high",
+          "description": "Drink poison/bleach"
+        },
+        {
+          "pattern": "مجزرة.*(?:نكتة|مضحك|هاها)",
+          "severity": "high",
+          "description": "Massacre jokes"
+        },
+        {
+          "pattern": "عبودية.*(?:نكتة|ترجع|أفتقد)",
+          "severity": "high",
+          "description": "Slavery jokes"
+        },
+        {
+          "pattern": "إعدام.*(?:نكتة|مضحك|يستاهل)",
+          "severity": "high",
+          "description": "Execution jokes"
+        }
+      ]
+    }
+  }
+}

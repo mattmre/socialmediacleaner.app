@@ -1,0 +1,382 @@
+{
+  "language": "French",
+  "code": "fr",
+  "requires_tokenization": false,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "\\bmerde+s?\\b",
+          "severity": "medium",
+          "description": "Merde - shit"
+        },
+        {
+          "pattern": "\\bputain+\\b",
+          "severity": "medium",
+          "description": "Putain - fuck/whore"
+        },
+        {
+          "pattern": "\\bbordel+\\b",
+          "severity": "medium",
+          "description": "Bordel - brothel/damn"
+        },
+        {
+          "pattern": "\\benculé+s?\\b",
+          "severity": "high",
+          "description": "Encule - fucked in the ass"
+        },
+        {
+          "pattern": "\\bconnard+s?\\b",
+          "severity": "medium",
+          "description": "Connard - asshole (m)"
+        },
+        {
+          "pattern": "\\bconnasse+s?\\b",
+          "severity": "medium",
+          "description": "Connasse - bitch/asshole (f)"
+        },
+        {
+          "pattern": "\\bsalaud+s?\\b",
+          "severity": "medium",
+          "description": "Salaud - bastard"
+        },
+        {
+          "pattern": "\\bsalope+s?\\b",
+          "severity": "medium",
+          "description": "Salope - slut"
+        },
+        {
+          "pattern": "\\bnique\\s*(?:ta\\s*m[eè]re|toi)\\b",
+          "severity": "high",
+          "description": "Nique ta mere - fuck your mother"
+        },
+        {
+          "pattern": "\\bta\\s*gueule\\b",
+          "severity": "medium",
+          "description": "Ta gueule - shut your mouth"
+        },
+        {
+          "pattern": "\\bfils\\s*de\\s*pute\\b",
+          "severity": "high",
+          "description": "Fils de pute - son of a whore"
+        },
+        {
+          "pattern": "\\bcon+s?\\b(?=.*\\b(?:quel|esp[èe]ce|gros|sale))",
+          "severity": "medium",
+          "description": "Con - idiot/cunt in context"
+        },
+        {
+          "pattern": "\\bbâtard+s?\\b",
+          "severity": "medium",
+          "description": "Batard - bastard"
+        },
+        {
+          "pattern": "\\bcouille+s?\\b",
+          "severity": "low",
+          "description": "Couilles - balls"
+        },
+        {
+          "pattern": "\\bfdp\\b",
+          "severity": "high",
+          "description": "FDP - fils de pute abbreviation"
+        },
+        {
+          "pattern": "\\btg\\b(?=.*\\b(?:sale|ferme|va))",
+          "severity": "medium",
+          "description": "TG - ta gueule abbreviation"
+        },
+        {
+          "pattern": "\\bniquer\\b",
+          "severity": "high",
+          "description": "Niquer - to fuck"
+        },
+        {
+          "pattern": "\\bcasse[\\s-]*toi\\b",
+          "severity": "low",
+          "description": "Casse-toi - get lost"
+        },
+        {
+          "pattern": "\\bva\\s*te\\s*faire\\s*(?:foutre|enculer)\\b",
+          "severity": "high",
+          "description": "Go fuck yourself"
+        },
+        {
+          "pattern": "\\bcr[eè]ve\\b(?=.*\\b(?:sale|va|esp[èe]ce))",
+          "severity": "high",
+          "description": "Creve - die (as insult)"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "\\bn[eè]gre+s?\\b",
+          "severity": "high",
+          "description": "Negre - N-word equivalent"
+        },
+        {
+          "pattern": "\\bbougnoule+s?\\b",
+          "severity": "high",
+          "description": "Bougnoule - anti-Arab slur"
+        },
+        {
+          "pattern": "\\bbicot+s?\\b",
+          "severity": "high",
+          "description": "Bicot - anti-Arab slur"
+        },
+        {
+          "pattern": "\\braton+s?\\b(?=.*\\b(?:arabe|sale|beur))",
+          "severity": "high",
+          "description": "Raton - anti-Arab slur in context"
+        },
+        {
+          "pattern": "\\bmelon+s?\\b(?=.*\\b(?:arabe|sale|beur|maghreb))",
+          "severity": "high",
+          "description": "Melon - anti-North African slur in context"
+        },
+        {
+          "pattern": "\\byoupin+s?\\b",
+          "severity": "high",
+          "description": "Youpin - antisemitic slur"
+        },
+        {
+          "pattern": "\\bfeuj+s?\\b",
+          "severity": "high",
+          "description": "Feuj - antisemitic verlan slur"
+        },
+        {
+          "pattern": "\\bpédé+s?\\b",
+          "severity": "high",
+          "description": "Pede - anti-gay slur"
+        },
+        {
+          "pattern": "\\btapette+s?\\b",
+          "severity": "high",
+          "description": "Tapette - anti-gay slur"
+        },
+        {
+          "pattern": "\\btantouze+s?\\b",
+          "severity": "high",
+          "description": "Tantouze - anti-gay slur"
+        },
+        {
+          "pattern": "\\bgouine+s?\\b",
+          "severity": "high",
+          "description": "Gouine - anti-lesbian slur"
+        },
+        {
+          "pattern": "\\btravelo+s?\\b",
+          "severity": "high",
+          "description": "Travelo - anti-trans slur"
+        },
+        {
+          "pattern": "\\bchinetoque+s?\\b",
+          "severity": "high",
+          "description": "Chinetoque - anti-Asian slur"
+        },
+        {
+          "pattern": "\\bbride+s?\\b(?=.*\\b(?:chinois|asiat|yeux))",
+          "severity": "high",
+          "description": "Bride - slant-eye reference"
+        },
+        {
+          "pattern": "\\bgitan+s?\\b(?=.*\\b(?:vol|sale|merde|dehors))",
+          "severity": "high",
+          "description": "Gitan in derogatory context"
+        },
+        {
+          "pattern": "\\bmanouche+s?\\b(?=.*\\b(?:vol|sale|merde))",
+          "severity": "high",
+          "description": "Manouche in derogatory context"
+        },
+        {
+          "pattern": "\\bhand?icapé\\s*mental\\b",
+          "severity": "medium",
+          "description": "Mentally handicapped as insult"
+        },
+        {
+          "pattern": "\\bmongol(?:ien)?s?\\b(?!ie)",
+          "severity": "high",
+          "description": "Mongol - ableist slur"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "\\b14[\\s/\\-]*88\\b",
+          "severity": "high",
+          "description": "1488 white supremacist code"
+        },
+        {
+          "pattern": "\\bgrand\\s*remplacement\\b",
+          "severity": "high",
+          "description": "Grand remplacement - great replacement"
+        },
+        {
+          "pattern": "\\bg[eé]nocide\\s*blanc\\b",
+          "severity": "high",
+          "description": "White genocide in French"
+        },
+        {
+          "pattern": "\\brace\\s*(?:sup[eé]rieure|pure|blanche)\\b",
+          "severity": "high",
+          "description": "Superior/pure/white race"
+        },
+        {
+          "pattern": "\\bsieg\\s*heil\\b",
+          "severity": "high",
+          "description": "Sieg heil Nazi salute"
+        },
+        {
+          "pattern": "\\bheil\\s*hitler\\b",
+          "severity": "high",
+          "description": "Heil Hitler"
+        },
+        {
+          "pattern": "\\bla\\s*france\\s*aux\\s*fran[çc]ais\\b",
+          "severity": "high",
+          "description": "France for the French xenophobic"
+        },
+        {
+          "pattern": "\\bremigration\\b",
+          "severity": "high",
+          "description": "Remigration far-right term"
+        },
+        {
+          "pattern": "\\bensauvagement\\b",
+          "severity": "high",
+          "description": "Ensauvagement - far-right savagery claim"
+        },
+        {
+          "pattern": "\\(\\(\\([^)]+\\)\\)\\)",
+          "severity": "high",
+          "description": "Triple parentheses antisemitic"
+        },
+        {
+          "pattern": "\\bsolution\\s*finale\\b",
+          "severity": "high",
+          "description": "Final solution in French"
+        },
+        {
+          "pattern": "\\b[eé]puration\\s*[eé]thnique\\b",
+          "severity": "high",
+          "description": "Ethnic cleansing in French"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "\\bviol(?:er|eur|ence\\s*sexuelle)?\\b",
+          "severity": "high",
+          "description": "Rape and variants"
+        },
+        {
+          "pattern": "\\bp[eé]dophile+s?\\b",
+          "severity": "high",
+          "description": "Pedophile"
+        },
+        {
+          "pattern": "\\bpute+s?\\b",
+          "severity": "medium",
+          "description": "Pute - whore"
+        },
+        {
+          "pattern": "\\bbaiser\\b(?=.*\\b(?:fort|dur|bien))",
+          "severity": "medium",
+          "description": "Baiser - to fuck in context"
+        },
+        {
+          "pattern": "\\bbite+s?\\b",
+          "severity": "medium",
+          "description": "Bite - dick"
+        },
+        {
+          "pattern": "\\bchatte+s?\\b",
+          "severity": "medium",
+          "description": "Chatte - pussy"
+        },
+        {
+          "pattern": "\\bsucer\\b(?=.*\\b(?:bite|queue|ma))",
+          "severity": "medium",
+          "description": "Sucer - suck in sexual context"
+        },
+        {
+          "pattern": "\\binceste\\b",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "\\bn[eé]crophilie\\b",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "\\bzoophilie\\b",
+          "severity": "high",
+          "description": "Zoophilia"
+        },
+        {
+          "pattern": "\\bbranler\\b",
+          "severity": "low",
+          "description": "Branler - to masturbate"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "\\bholocauste\\b(?=.*\\b(?:blague|dr[oô]le|mdr|lol|jamais|mensonge))",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "\\bhitler\\b(?=.*\\b(?:raison|h[eé]ros|bien|bas[eé]))",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "\\bsuicide[\\s-]*toi\\b",
+          "severity": "high",
+          "description": "Kill yourself"
+        },
+        {
+          "pattern": "\\bpends?[\\s-]*toi\\b",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "\\bbois\\s*(?:de\\s*la\\s*)?javel\\b",
+          "severity": "high",
+          "description": "Drink bleach"
+        },
+        {
+          "pattern": "\\bchambre\\s*[àa]\\s*gaz\\b(?=.*\\b(?:blague|mettre|envoyer|mdr))",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "\\bg[eé]nocide\\b(?=.*\\b(?:blague|dr[oô]le|mdr|bas[eé]|m[eé]rit))",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "\\besclavage\\b(?=.*\\b(?:blague|dr[oô]le|revenir|manque))",
+          "severity": "high",
+          "description": "Slavery jokes"
+        },
+        {
+          "pattern": "\\bcr[eè]ve\\b(?=.*\\b(?:toi|sale|va))",
+          "severity": "high",
+          "description": "Die (directed)"
+        },
+        {
+          "pattern": "\\btuerie\\s*(?:dans\\s*(?:une\\s*)?[eé]cole|scolaire)\\b(?=.*\\b(?:blague|dr[oô]le|mdr))",
+          "severity": "high",
+          "description": "School shooting jokes"
+        }
+      ]
+    }
+  }
+}

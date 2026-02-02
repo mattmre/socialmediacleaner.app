@@ -1,0 +1,317 @@
+{
+  "language": "Portuguese",
+  "code": "pt",
+  "requires_tokenization": false,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "\\bfilho\\s*da\\s*put[a@]\\b",
+          "severity": "high",
+          "description": "Filho da puta - son of a bitch"
+        },
+        {
+          "pattern": "\\bput[a@]\\s*(?:que\\s*pariu|merda)\\b",
+          "severity": "high",
+          "description": "Puta que pariu - goddamn"
+        },
+        {
+          "pattern": "\\bmerda+s?\\b",
+          "severity": "medium",
+          "description": "Merda - shit"
+        },
+        {
+          "pattern": "\\bcaralho+s?\\b",
+          "severity": "medium",
+          "description": "Caralho - dick/damn"
+        },
+        {
+          "pattern": "\\bfoda[\\s-]*se\\b",
+          "severity": "high",
+          "description": "Foda-se - fuck it"
+        },
+        {
+          "pattern": "\\bporra+s?\\b",
+          "severity": "medium",
+          "description": "Porra - cum/damn"
+        },
+        {
+          "pattern": "\\bcuzão\\b",
+          "severity": "medium",
+          "description": "Cuzão - asshole"
+        },
+        {
+          "pattern": "\\barrombad[oa]\\b",
+          "severity": "high",
+          "description": "Arrombado - broken open (vulgar insult)"
+        },
+        {
+          "pattern": "\\bviad[oa]\\b",
+          "severity": "high",
+          "description": "Viado - anti-gay slur (Brazil)"
+        },
+        {
+          "pattern": "\\bvagabund[oa]\\b",
+          "severity": "medium",
+          "description": "Vagabundo - bum/slut"
+        },
+        {
+          "pattern": "\\bdesgraçad[oa]\\b",
+          "severity": "medium",
+          "description": "Desgraçado - wretch"
+        },
+        {
+          "pattern": "\\bcabrão\\b",
+          "severity": "medium",
+          "description": "Cabrão - bastard (Portugal)"
+        },
+        {
+          "pattern": "\\btomar\\s*no\\s*cu\\b",
+          "severity": "high",
+          "description": "Take it in the ass"
+        },
+        {
+          "pattern": "\\bpau\\s*no\\s*cu\\b",
+          "severity": "high",
+          "description": "Dick in the ass"
+        },
+        {
+          "pattern": "\\bvai\\s*(?:se\\s*fuder|tomar)\\b",
+          "severity": "high",
+          "description": "Go fuck yourself"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "\\bpreto+s?\\s*(?:de\\s*merda|imundo|safad)\\b",
+          "severity": "high",
+          "description": "Anti-Black racist insult"
+        },
+        {
+          "pattern": "\\bcrioulo+s?\\b(?=.*\\b(?:merda|safad|sujo))",
+          "severity": "high",
+          "description": "Crioulo in racist context"
+        },
+        {
+          "pattern": "\\bmacac[oa]\\b(?=.*\\b(?:pret|negr|safad))",
+          "severity": "high",
+          "description": "Macaco - monkey as racial slur"
+        },
+        {
+          "pattern": "\\bviad[oa]+s?\\b",
+          "severity": "high",
+          "description": "Viado - anti-gay slur"
+        },
+        {
+          "pattern": "\\bbicha+s?\\b",
+          "severity": "high",
+          "description": "Bicha - anti-gay slur"
+        },
+        {
+          "pattern": "\\bsapat[ãa]o\\b",
+          "severity": "high",
+          "description": "Sapatão - anti-lesbian slur"
+        },
+        {
+          "pattern": "\\btravec[oa]+s?\\b",
+          "severity": "high",
+          "description": "Traveco - anti-trans slur"
+        },
+        {
+          "pattern": "\\bjudeu+s?\\s*(?:de\\s*merda|sujo|avar)\\b",
+          "severity": "high",
+          "description": "Antisemitic insult"
+        },
+        {
+          "pattern": "\\bchina+s?\\s*de\\s*merda\\b",
+          "severity": "high",
+          "description": "Anti-Chinese insult"
+        },
+        {
+          "pattern": "\\bjapon[eê]s\\s*de\\s*merda\\b",
+          "severity": "high",
+          "description": "Anti-Japanese insult"
+        },
+        {
+          "pattern": "\\bretardad[oa]\\b",
+          "severity": "medium",
+          "description": "Retardado - ableist slur"
+        },
+        {
+          "pattern": "\\bmongol(?:óide)?\\b",
+          "severity": "high",
+          "description": "Mongoloide - ableist slur"
+        },
+        {
+          "pattern": "\\bcigano+s?\\b(?=.*\\b(?:roubar|sujo|merda|ladr))",
+          "severity": "high",
+          "description": "Cigano in derogatory context"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "\\b14[\\s/\\-]*88\\b",
+          "severity": "high",
+          "description": "1488 white supremacist code"
+        },
+        {
+          "pattern": "\\bgrande\\s*substituição\\b",
+          "severity": "high",
+          "description": "Great replacement in Portuguese"
+        },
+        {
+          "pattern": "\\bgenoc[ií]dio\\s*branco\\b",
+          "severity": "high",
+          "description": "White genocide in Portuguese"
+        },
+        {
+          "pattern": "\\braça\\s*(?:superior|pura|branca)\\b",
+          "severity": "high",
+          "description": "Superior/pure/white race"
+        },
+        {
+          "pattern": "\\bsieg\\s*heil\\b",
+          "severity": "high",
+          "description": "Sieg heil"
+        },
+        {
+          "pattern": "\\bheil\\s*hitler\\b",
+          "severity": "high",
+          "description": "Heil Hitler"
+        },
+        {
+          "pattern": "\\(\\(\\([^)]+\\)\\)\\)",
+          "severity": "high",
+          "description": "Triple parentheses antisemitic"
+        },
+        {
+          "pattern": "\\bsolução\\s*final\\b",
+          "severity": "high",
+          "description": "Final solution"
+        },
+        {
+          "pattern": "\\blimpeza\\s*[eé]tnica\\b",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "\\binvas[ãa]o\\s*(?:imigrante|migratória)\\b",
+          "severity": "high",
+          "description": "Immigrant invasion rhetoric"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "\\bestupro|estuprar\\b",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "\\bped[oó]fil[oa]\\b",
+          "severity": "high",
+          "description": "Pedophile"
+        },
+        {
+          "pattern": "\\bvagabund[oa]\\b",
+          "severity": "medium",
+          "description": "Slut"
+        },
+        {
+          "pattern": "\\bprostitu(?:ta|ição)\\b",
+          "severity": "medium",
+          "description": "Prostitute"
+        },
+        {
+          "pattern": "\\bfoder\\b",
+          "severity": "medium",
+          "description": "Foder - to fuck"
+        },
+        {
+          "pattern": "\\bpau\\b(?=.*\\b(?:grande|chupa|mama))",
+          "severity": "medium",
+          "description": "Pau - dick in sexual context"
+        },
+        {
+          "pattern": "\\bbuceta\\b",
+          "severity": "medium",
+          "description": "Buceta - pussy (Brazil)"
+        },
+        {
+          "pattern": "\\bincesto\\b",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "\\bnecrofilia\\b",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "\\bzoofilia\\b",
+          "severity": "high",
+          "description": "Zoophilia"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "\\bholocausto\\b(?=.*\\b(?:piada|engra[çc]ad|kk|mentira|nunca))",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "\\bhitler\\b(?=.*\\b(?:raz[ãa]o|her[oó]i|certo|basado|devia))",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "\\bse\\s*mat[ae]\\b",
+          "severity": "high",
+          "description": "Kill yourself"
+        },
+        {
+          "pattern": "\\bse\\s*enforc[ae]\\b",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "\\bc[âa]mara\\s*de\\s*g[aá]s\\b(?=.*\\b(?:piada|meter|mandar|kk))",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "\\bgenoc[ií]dio\\b(?=.*\\b(?:piada|engra[çc]ad|kk|basado|merec))",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "\\bescravid[ãa]o\\b(?=.*\\b(?:piada|engra[çc]ad|voltar|saudade))",
+          "severity": "high",
+          "description": "Slavery jokes"
+        },
+        {
+          "pattern": "\\btoma\\s*(?:veneno|água\\s*sanitária)\\b",
+          "severity": "high",
+          "description": "Drink poison/bleach"
+        },
+        {
+          "pattern": "\\btiroteio\\s*(?:em\\s*)?escola\\b(?=.*\\b(?:piada|engra[çc]ad|kk))",
+          "severity": "high",
+          "description": "School shooting jokes"
+        },
+        {
+          "pattern": "\\blinchamento\\b(?=.*\\b(?:piada|merec|dever))",
+          "severity": "high",
+          "description": "Lynching jokes"
+        }
+      ]
+    }
+  }
+}

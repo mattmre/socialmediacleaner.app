@@ -1,0 +1,322 @@
+{
+  "language": "Turkish",
+  "code": "tr",
+  "requires_tokenization": false,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "\\bsiktir(?:\\s*git)?\\b",
+          "severity": "high",
+          "description": "Siktir - fuck off"
+        },
+        {
+          "pattern": "\\bamnakoyim|amk\\b",
+          "severity": "high",
+          "description": "Amina koyim - fuck your pussy"
+        },
+        {
+          "pattern": "\\borospu(?:\\s*çocuğu)?\\b",
+          "severity": "high",
+          "description": "Orospu cocugu - son of a whore"
+        },
+        {
+          "pattern": "\\bpiç+\\b",
+          "severity": "medium",
+          "description": "Piç - bastard"
+        },
+        {
+          "pattern": "\\byarrak\\b",
+          "severity": "medium",
+          "description": "Yarrak - dick"
+        },
+        {
+          "pattern": "\\bsik+\\b(?=.*\\b(?:kafa|kafalı|yüzlü))",
+          "severity": "medium",
+          "description": "Sik - dick in compound insults"
+        },
+        {
+          "pattern": "\\bgöt+\\b(?=.*\\b(?:herif|oğlanı|deliği))",
+          "severity": "medium",
+          "description": "Göt - ass in compounds"
+        },
+        {
+          "pattern": "\\blan\\b",
+          "severity": "low",
+          "description": "Lan - hey (rude)"
+        },
+        {
+          "pattern": "\\bmanyak\\b",
+          "severity": "medium",
+          "description": "Manyak - maniac/crazy"
+        },
+        {
+          "pattern": "\\bgerizekal[ıi]\\b",
+          "severity": "medium",
+          "description": "Gerizekalı - retard"
+        },
+        {
+          "pattern": "\\bsalak\\b",
+          "severity": "low",
+          "description": "Salak - stupid"
+        },
+        {
+          "pattern": "\\baptal\\b",
+          "severity": "low",
+          "description": "Aptal - stupid"
+        },
+        {
+          "pattern": "\\bmal\\b(?=.*\\b(?:herif|mısın|gibi))",
+          "severity": "medium",
+          "description": "Mal - animal/idiot"
+        },
+        {
+          "pattern": "\\bbok\\b",
+          "severity": "medium",
+          "description": "Bok - shit"
+        },
+        {
+          "pattern": "\\bhayvan\\b(?=.*\\b(?:herif|seni|gibi))",
+          "severity": "medium",
+          "description": "Hayvan - animal as insult"
+        },
+        {
+          "pattern": "\\bana(?:nı|n[ıi])\\s*(?:sik|avrad)\\b",
+          "severity": "high",
+          "description": "Mother-related vulgar insults"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "\\bzenci(?=.*\\b(?:bok|pis|kirli|siktir))",
+          "severity": "high",
+          "description": "Zenci in derogatory context"
+        },
+        {
+          "pattern": "\\barap(?=.*\\b(?:bok|pis|kirli|siktir))",
+          "severity": "high",
+          "description": "Arap in derogatory context"
+        },
+        {
+          "pattern": "\\bkürt(?=.*\\b(?:bok|pis|eşek|siktir|terörist))",
+          "severity": "high",
+          "description": "Kürt in derogatory context"
+        },
+        {
+          "pattern": "\\bgâvur\\b(?=.*\\b(?:pis|kirli|bok|siktir))",
+          "severity": "high",
+          "description": "Gâvur - infidel slur in context"
+        },
+        {
+          "pattern": "\\bibne\\b",
+          "severity": "high",
+          "description": "Ibne - anti-gay slur"
+        },
+        {
+          "pattern": "\\btop\\b(?=.*\\b(?:seni|ibne|orospu))",
+          "severity": "high",
+          "description": "Top - anti-gay in context"
+        },
+        {
+          "pattern": "\\byahudi(?=.*\\b(?:pis|kirli|hain))",
+          "severity": "high",
+          "description": "Yahudi in antisemitic context"
+        },
+        {
+          "pattern": "\\bermeni(?=.*\\b(?:piç|dölü|köpeği))",
+          "severity": "high",
+          "description": "Ermeni in derogatory context"
+        },
+        {
+          "pattern": "\\brum(?=.*\\b(?:piç|dölü|köpeği|siktir))",
+          "severity": "high",
+          "description": "Rum (Greek) in derogatory context"
+        },
+        {
+          "pattern": "\\bengelli(?=.*\\b(?:siktir|salak|gerizekal))",
+          "severity": "medium",
+          "description": "Engelli - disabled as insult"
+        },
+        {
+          "pattern": "\\bözürlü\\b(?=.*\\b(?:seni|herif|gibi))",
+          "severity": "medium",
+          "description": "Özürlü - handicapped as insult"
+        },
+        {
+          "pattern": "\\bçingene(?=.*\\b(?:pis|hırsız|kirli))",
+          "severity": "high",
+          "description": "Çingene - Romani slur in context"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "\\b14[\\s/\\-]*88\\b",
+          "severity": "high",
+          "description": "1488 code"
+        },
+        {
+          "pattern": "\\bbüyük\\s*değişim\\b",
+          "severity": "high",
+          "description": "Great replacement"
+        },
+        {
+          "pattern": "\\betnik\\s*temizlik\\b",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "\\bson\\s*çözüm\\b",
+          "severity": "high",
+          "description": "Final solution"
+        },
+        {
+          "pattern": "\\bheil\\s*hitler\\b",
+          "severity": "high",
+          "description": "Heil Hitler"
+        },
+        {
+          "pattern": "\\bsieg\\s*heil\\b",
+          "severity": "high",
+          "description": "Sieg heil"
+        },
+        {
+          "pattern": "\\bermeni\\s*soykırımı.*(?:yalan|olmadı|uydurma)",
+          "severity": "high",
+          "description": "Armenian genocide denial"
+        },
+        {
+          "pattern": "\\b(?:türk|türkiye).*(?:türkler|türklerin)\\s*(?:dir|dır)\\b",
+          "severity": "medium",
+          "description": "Turkey for Turks rhetoric"
+        },
+        {
+          "pattern": "\\byahudi\\s*(?:lobisi|komplosu|kontrolü)\\b",
+          "severity": "high",
+          "description": "Jewish lobby/conspiracy"
+        },
+        {
+          "pattern": "\\(\\(\\([^)]+\\)\\)\\)",
+          "severity": "high",
+          "description": "Triple parentheses antisemitic"
+        },
+        {
+          "pattern": "\\bsoykırım.*(?:hak\\s*etti|lazım|gerek)\\b",
+          "severity": "high",
+          "description": "Genocide advocacy"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "\\btecavüz\\b",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "\\bpedofili\\b",
+          "severity": "high",
+          "description": "Pedophilia"
+        },
+        {
+          "pattern": "\\borospu\\b",
+          "severity": "medium",
+          "description": "Whore"
+        },
+        {
+          "pattern": "\\bsikişmek\\b",
+          "severity": "medium",
+          "description": "To fuck"
+        },
+        {
+          "pattern": "\\bsakso\\b",
+          "severity": "medium",
+          "description": "Blowjob"
+        },
+        {
+          "pattern": "\\bensest\\b",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "\\bnekrofili\\b",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "\\bzoofili\\b",
+          "severity": "high",
+          "description": "Zoophilia"
+        },
+        {
+          "pattern": "\\b31\\b(?=.*\\b(?:çek|patlat))",
+          "severity": "low",
+          "description": "31 - masturbation slang"
+        },
+        {
+          "pattern": "\\bam\\b(?=.*\\b(?:yala|sik))",
+          "severity": "medium",
+          "description": "Am - vagina in sexual context"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "\\bholokost\\b(?=.*\\b(?:şaka|komik|yalan|olmadı))",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "\\bhitler\\b(?=.*\\b(?:haklı|kahraman|iyi|yapmalı))",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "\\bintihar\\s*et\\b",
+          "severity": "high",
+          "description": "Kill yourself (commit suicide)"
+        },
+        {
+          "pattern": "\\bas\\b(?=.*\\b(?:kendini|seni))",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "\\bgaz\\s*odası\\b(?=.*\\b(?:şaka|komik|sok|gönder))",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "\\bsoykırım\\b(?=.*\\b(?:şaka|komik|hak\\s*etti))",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "\\bçamaşır\\s*suyu\\s*iç\\b",
+          "severity": "high",
+          "description": "Drink bleach"
+        },
+        {
+          "pattern": "\\bkölelik\\b(?=.*\\b(?:şaka|komik|geri|özledim))",
+          "severity": "high",
+          "description": "Slavery jokes"
+        },
+        {
+          "pattern": "\\bokul\\s*(?:saldırısı|baskını)\\b(?=.*\\b(?:şaka|komik|lol))",
+          "severity": "high",
+          "description": "School shooting jokes"
+        },
+        {
+          "pattern": "\\bkys\\b",
+          "severity": "high",
+          "description": "KYS"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "language": "Romanian",
+  "code": "ro",
+  "requires_tokenization": false,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "\\bfut(?:e|ut[eă])?\\b",
+          "severity": "high",
+          "description": "Fute - to fuck"
+        },
+        {
+          "pattern": "\\bcur(?:vă|ve)?\\b",
+          "severity": "medium",
+          "description": "Curva - whore"
+        },
+        {
+          "pattern": "\\bpulă\\b",
+          "severity": "medium",
+          "description": "Pula - dick"
+        },
+        {
+          "pattern": "\\bpizdă\\b",
+          "severity": "high",
+          "description": "Pizda - cunt"
+        },
+        {
+          "pattern": "\\brahat\\b",
+          "severity": "low",
+          "description": "Rahat - shit"
+        },
+        {
+          "pattern": "\\bfiu\\s*de\\s*curvă\\b",
+          "severity": "high",
+          "description": "Son of a whore"
+        },
+        {
+          "pattern": "\\bbou(?:le)?\\b(?=.*\\b(?:ești|sunteți|mare))",
+          "severity": "low",
+          "description": "Bou - ox/idiot"
+        },
+        {
+          "pattern": "\\bidiot+\\b",
+          "severity": "low",
+          "description": "Idiot"
+        },
+        {
+          "pattern": "\\bprost+\\b",
+          "severity": "low",
+          "description": "Prost - stupid"
+        },
+        {
+          "pattern": "\\bdute[\\s-]*n\\s*pulă\\b",
+          "severity": "high",
+          "description": "Go to dick"
+        },
+        {
+          "pattern": "\\bmuie\\b",
+          "severity": "high",
+          "description": "Muie - blowjob/fuck"
+        },
+        {
+          "pattern": "\\btaci\\s*(?:din\\s*gură|dracu)\\b",
+          "severity": "medium",
+          "description": "Shut up"
+        },
+        {
+          "pattern": "\\bcăcat\\b",
+          "severity": "low",
+          "description": "Cacat - shit"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "\\bcioară\\b",
+          "severity": "high",
+          "description": "Cioara - crow (anti-Romani slur)"
+        },
+        {
+          "pattern": "\\bțigan+\\b(?=.*\\b(?:murdar|hoț|rahat|fute|curv))",
+          "severity": "high",
+          "description": "Tigan in derogatory context"
+        },
+        {
+          "pattern": "\\bbozgor+\\b",
+          "severity": "high",
+          "description": "Bozgor - anti-Hungarian slur"
+        },
+        {
+          "pattern": "\\bpoponar+\\b",
+          "severity": "high",
+          "description": "Poponar - anti-gay slur"
+        },
+        {
+          "pattern": "\\bbulangiu+\\b",
+          "severity": "high",
+          "description": "Bulangiu - anti-gay slur"
+        },
+        {
+          "pattern": "\\bevreu+\\b(?=.*\\b(?:murdar|rahat|zgârcit))",
+          "severity": "high",
+          "description": "Jewish in antisemitic context"
+        },
+        {
+          "pattern": "\\bnegru+\\b(?=.*\\b(?:murdar|rahat|sclav))",
+          "severity": "high",
+          "description": "Black in racist context"
+        },
+        {
+          "pattern": "\\bretardat+\\b",
+          "severity": "medium",
+          "description": "Retarded"
+        },
+        {
+          "pattern": "\\bhandicapat+\\b(?=.*\\b(?:ești|sunteți|mare))",
+          "severity": "medium",
+          "description": "Handicapped as insult"
+        },
+        {
+          "pattern": "\\bmongol+\\b(?!ia)",
+          "severity": "high",
+          "description": "Mongol ableist slur"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "\\b14[\\s/\\-]*88\\b",
+          "severity": "high",
+          "description": "1488 code"
+        },
+        {
+          "pattern": "\\bmarea\\s*înlocuire\\b",
+          "severity": "high",
+          "description": "Great replacement"
+        },
+        {
+          "pattern": "\\bepurare\\s*etnică\\b",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "\\bsoluția\\s*finală\\b",
+          "severity": "high",
+          "description": "Final solution"
+        },
+        {
+          "pattern": "\\bheil\\s*hitler\\b",
+          "severity": "high",
+          "description": "Heil Hitler"
+        },
+        {
+          "pattern": "\\bsieg\\s*heil\\b",
+          "severity": "high",
+          "description": "Sieg heil"
+        },
+        {
+          "pattern": "\\bromânia\\s*(?:pentru|a)\\s*români(?:lor)?\\b",
+          "severity": "high",
+          "description": "Romania for Romanians"
+        },
+        {
+          "pattern": "\\bstrăini(?:i)?\\s*(?:afară|plecați)\\b",
+          "severity": "high",
+          "description": "Foreigners out"
+        },
+        {
+          "pattern": "\\(\\(\\([^)]+\\)\\)\\)",
+          "severity": "high",
+          "description": "Triple parentheses"
+        },
+        {
+          "pattern": "\\blegionar+\\b(?=.*\\b(?:erou|corect|bine))",
+          "severity": "high",
+          "description": "Iron Guard glorification"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "\\bviol(?:at)?\\b",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "\\bpedofil(?:ie)?\\b",
+          "severity": "high",
+          "description": "Pedophilia"
+        },
+        {
+          "pattern": "\\bcurvă\\b",
+          "severity": "medium",
+          "description": "Whore"
+        },
+        {
+          "pattern": "\\bfute\\b",
+          "severity": "medium",
+          "description": "To fuck"
+        },
+        {
+          "pattern": "\\bincest\\b",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "\\bnecrofilie\\b",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "\\bzoofilie\\b",
+          "severity": "high",
+          "description": "Zoophilia"
+        },
+        {
+          "pattern": "\\bmuie\\b",
+          "severity": "medium",
+          "description": "Blowjob"
+        },
+        {
+          "pattern": "\\blabă\\b",
+          "severity": "low",
+          "description": "Handjob/masturbation"
+        },
+        {
+          "pattern": "\\bsex\\s*oral\\b",
+          "severity": "medium",
+          "description": "Oral sex"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "\\bholocaust\\b(?=.*\\b(?:glumă|amuzant|minciună|niciodată))",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "\\bhitler\\b(?=.*\\b(?:dreptate|erou|bine|trebuia))",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "\\bsinucide[\\s-]*te\\b",
+          "severity": "high",
+          "description": "Kill yourself"
+        },
+        {
+          "pattern": "\\bspânzură[\\s-]*te\\b",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "\\bcamera\\s*de\\s*gaz\\b(?=.*\\b(?:glumă|amuzant|pune|trimite))",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "\\bgenocid\\b(?=.*\\b(?:glumă|amuzant|merită))",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "\\bbea\\s*(?:înălbitor|otravă)\\b",
+          "severity": "high",
+          "description": "Drink bleach/poison"
+        },
+        {
+          "pattern": "\\bsclavie\\b(?=.*\\b(?:glumă|amuzant|înapoi|lipsește))",
+          "severity": "high",
+          "description": "Slavery jokes"
+        },
+        {
+          "pattern": "\\bkys\\b",
+          "severity": "high",
+          "description": "KYS"
+        },
+        {
+          "pattern": "\\bîmpușcătură\\s*(?:în\\s*)?școală\\b(?=.*\\b(?:glumă|amuzant|lol))",
+          "severity": "high",
+          "description": "School shooting jokes"
+        }
+      ]
+    }
+  }
+}

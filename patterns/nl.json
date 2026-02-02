@@ -1,0 +1,327 @@
+{
+  "language": "Dutch",
+  "code": "nl",
+  "requires_tokenization": false,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "\\bgodverdomme\\b",
+          "severity": "medium",
+          "description": "Goddamn"
+        },
+        {
+          "pattern": "\\bklootzak(?:ken)?\\b",
+          "severity": "medium",
+          "description": "Klootzak - asshole"
+        },
+        {
+          "pattern": "\\blul+(?:hannes)?\\b",
+          "severity": "medium",
+          "description": "Lul - dick/idiot"
+        },
+        {
+          "pattern": "\\bkutwijf\\b",
+          "severity": "high",
+          "description": "Kutwijf - cunt woman"
+        },
+        {
+          "pattern": "\\bkut+\\b",
+          "severity": "medium",
+          "description": "Kut - cunt"
+        },
+        {
+          "pattern": "\\bhoer(?:en)?\\b",
+          "severity": "medium",
+          "description": "Hoer - whore"
+        },
+        {
+          "pattern": "\\bhoerenzoon\\b",
+          "severity": "high",
+          "description": "Hoerenzoon - son of a whore"
+        },
+        {
+          "pattern": "\\btyfuslijer\\b",
+          "severity": "high",
+          "description": "Disease curse (typhus sufferer)"
+        },
+        {
+          "pattern": "\\bkankerlijer\\b",
+          "severity": "high",
+          "description": "Cancer sufferer - disease curse"
+        },
+        {
+          "pattern": "\\bkanker+\\b(?=.*\\b(?:hoer|lul|kut|mongool|debiel))",
+          "severity": "high",
+          "description": "Kanker as intensifier with insult"
+        },
+        {
+          "pattern": "\\btering(?:lijer)?\\b",
+          "severity": "high",
+          "description": "Tuberculosis curse"
+        },
+        {
+          "pattern": "\\bslet+(?:je)?\\b",
+          "severity": "medium",
+          "description": "Slet - slut"
+        },
+        {
+          "pattern": "\\bschoft+\\b",
+          "severity": "medium",
+          "description": "Schoft - scoundrel"
+        },
+        {
+          "pattern": "\\bdebiel+\\b",
+          "severity": "medium",
+          "description": "Debiel - moron"
+        },
+        {
+          "pattern": "\\beikel+\\b",
+          "severity": "medium",
+          "description": "Eikel - glans/jerk"
+        },
+        {
+          "pattern": "\\brot\\s*op\\b",
+          "severity": "medium",
+          "description": "Rot op - fuck off"
+        },
+        {
+          "pattern": "\\bhou\\s*je\\s*bek\\b",
+          "severity": "medium",
+          "description": "Shut your mouth"
+        },
+        {
+          "pattern": "\\bsodemieter\\b",
+          "severity": "medium",
+          "description": "Sodemieter - sodomite curse"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "\\bneger+s?\\b",
+          "severity": "high",
+          "description": "Neger - N-word equivalent"
+        },
+        {
+          "pattern": "\\bnikker+s?\\b",
+          "severity": "high",
+          "description": "Nikker - N-word variant"
+        },
+        {
+          "pattern": "\\bkutmarokkaan\\b",
+          "severity": "high",
+          "description": "Anti-Moroccan slur"
+        },
+        {
+          "pattern": "\\bmarokkaan\\b(?=.*\\b(?:kut|kanker|vieze|terug))",
+          "severity": "high",
+          "description": "Moroccan in hateful context"
+        },
+        {
+          "pattern": "\\btokkie+s?\\b(?=.*\\b(?:kut|kanker|vieze))",
+          "severity": "medium",
+          "description": "Tokkie - white trash in hateful context"
+        },
+        {
+          "pattern": "\\bflikker+s?\\b",
+          "severity": "high",
+          "description": "Flikker - anti-gay slur"
+        },
+        {
+          "pattern": "\\bmietje+s?\\b",
+          "severity": "medium",
+          "description": "Mietje - sissy/anti-gay"
+        },
+        {
+          "pattern": "\\bpot+(?:je)?\\b(?=.*\\b(?:vieze|gore|lesb))",
+          "severity": "high",
+          "description": "Pot - anti-lesbian in context"
+        },
+        {
+          "pattern": "\\bzigeuner+s?\\b(?=.*\\b(?:vieze|stelen|kut))",
+          "severity": "high",
+          "description": "Zigeuner - anti-Romani in context"
+        },
+        {
+          "pattern": "\\bjood\\b(?=.*\\b(?:vieze|kut|kanker|gas))",
+          "severity": "high",
+          "description": "Jood in hateful context"
+        },
+        {
+          "pattern": "\\bmongool\\b",
+          "severity": "high",
+          "description": "Mongool - ableist slur"
+        },
+        {
+          "pattern": "\\bspleetoog\\b",
+          "severity": "high",
+          "description": "Spleetoog - anti-Asian slur"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "\\b14[\\s/\\-]*88\\b",
+          "severity": "high",
+          "description": "1488 code"
+        },
+        {
+          "pattern": "\\bgrote\\s*vervanging\\b",
+          "severity": "high",
+          "description": "Great replacement in Dutch"
+        },
+        {
+          "pattern": "\\bomvolking\\b",
+          "severity": "high",
+          "description": "Ethnic replacement"
+        },
+        {
+          "pattern": "\\bsieg\\s*heil\\b",
+          "severity": "high",
+          "description": "Sieg heil"
+        },
+        {
+          "pattern": "\\bheil\\s*hitler\\b",
+          "severity": "high",
+          "description": "Heil Hitler"
+        },
+        {
+          "pattern": "\\bnederland\\s*(?:voor|aan)\\s*(?:de\\s*)?nederlanders\\b",
+          "severity": "high",
+          "description": "Netherlands for the Dutch"
+        },
+        {
+          "pattern": "\\beindoplossing\\b",
+          "severity": "high",
+          "description": "Final solution in Dutch"
+        },
+        {
+          "pattern": "\\bethnische\\s*zuivering\\b",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "\\(\\(\\([^)]+\\)\\)\\)",
+          "severity": "high",
+          "description": "Triple parentheses antisemitic"
+        },
+        {
+          "pattern": "\\bwit+e?\\s*(?:trots|macht|genocide)\\b",
+          "severity": "high",
+          "description": "White pride/power/genocide"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "\\bverkracht(?:en|er|ing)?\\b",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "\\bpedofiel+\\b",
+          "severity": "high",
+          "description": "Pedophile"
+        },
+        {
+          "pattern": "\\bslet+\\b",
+          "severity": "medium",
+          "description": "Slut"
+        },
+        {
+          "pattern": "\\bneuken\\b",
+          "severity": "medium",
+          "description": "Neuken - to fuck"
+        },
+        {
+          "pattern": "\\bpik+\\b(?=.*\\b(?:zuigen|grote))",
+          "severity": "medium",
+          "description": "Pik - dick in context"
+        },
+        {
+          "pattern": "\\bkut+\\b(?=.*\\b(?:likken|nat|strak))",
+          "severity": "medium",
+          "description": "Kut - pussy in sexual context"
+        },
+        {
+          "pattern": "\\bincest\\b",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "\\bnecrofilie\\b",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "\\bzoöfilie\\b",
+          "severity": "high",
+          "description": "Zoophilia"
+        },
+        {
+          "pattern": "\\baftrekken\\b",
+          "severity": "low",
+          "description": "Aftrekken - to jerk off"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "\\bholocaust\\b(?=.*\\b(?:grap|grappig|lol|leugen|nooit))",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "\\bhitler\\b(?=.*\\b(?:gelijk|held|goed|based|moest))",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "\\bpleeg\\s*zelfmoord\\b",
+          "severity": "high",
+          "description": "Commit suicide"
+        },
+        {
+          "pattern": "\\bga\\s*je\\s*(?:verhangen|ophangen)\\b",
+          "severity": "high",
+          "description": "Go hang yourself"
+        },
+        {
+          "pattern": "\\bgaskamer+s?\\b(?=.*\\b(?:grap|grappig|stop|moeten))",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "\\bgenociode\\b(?=.*\\b(?:grap|grappig|lol|based|verdien))",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "\\bdrink\\s*(?:bleekmiddel|gif)\\b",
+          "severity": "high",
+          "description": "Drink bleach/poison"
+        },
+        {
+          "pattern": "\\bschietpartij\\b(?=.*\\b(?:grap|grappig|lol|school))",
+          "severity": "high",
+          "description": "Shooting jokes"
+        },
+        {
+          "pattern": "\\bslavernij\\b(?=.*\\b(?:grap|grappig|terug|mis))",
+          "severity": "high",
+          "description": "Slavery jokes"
+        },
+        {
+          "pattern": "\\bkys\\b",
+          "severity": "high",
+          "description": "KYS - kill yourself"
+        }
+      ]
+    }
+  }
+}

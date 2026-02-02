@@ -1,0 +1,367 @@
+{
+  "language": "Chinese (Simplified)",
+  "code": "zh",
+  "requires_tokenization": true,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "他妈的",
+          "severity": "medium",
+          "description": "Ta ma de - fuck/his mother's"
+        },
+        {
+          "pattern": "操你妈",
+          "severity": "high",
+          "description": "Cao ni ma - fuck your mother"
+        },
+        {
+          "pattern": "操你",
+          "severity": "high",
+          "description": "Cao ni - fuck you"
+        },
+        {
+          "pattern": "肏",
+          "severity": "high",
+          "description": "Cao - fuck (explicit character)"
+        },
+        {
+          "pattern": "草泥马",
+          "severity": "medium",
+          "description": "Grass mud horse - homophone fuck your mother"
+        },
+        {
+          "pattern": "傻逼",
+          "severity": "medium",
+          "description": "Shabi - stupid cunt"
+        },
+        {
+          "pattern": "二逼",
+          "severity": "medium",
+          "description": "Erbi - idiot"
+        },
+        {
+          "pattern": "逼",
+          "severity": "medium",
+          "description": "Bi - cunt"
+        },
+        {
+          "pattern": "狗屎",
+          "severity": "low",
+          "description": "Goushi - dog shit"
+        },
+        {
+          "pattern": "混蛋",
+          "severity": "medium",
+          "description": "Hundan - bastard"
+        },
+        {
+          "pattern": "王八蛋",
+          "severity": "medium",
+          "description": "Wangbadan - son of a bitch"
+        },
+        {
+          "pattern": "滚蛋",
+          "severity": "medium",
+          "description": "Gundan - get lost"
+        },
+        {
+          "pattern": "去死",
+          "severity": "high",
+          "description": "Qu si - go die"
+        },
+        {
+          "pattern": "妈的",
+          "severity": "medium",
+          "description": "Ma de - damn/mother's"
+        },
+        {
+          "pattern": "贱人",
+          "severity": "medium",
+          "description": "Jianren - cheap/despicable person"
+        },
+        {
+          "pattern": "废物",
+          "severity": "medium",
+          "description": "Feiwu - waste/useless person"
+        },
+        {
+          "pattern": "狗日的",
+          "severity": "high",
+          "description": "Gouri de - dog-fucked"
+        },
+        {
+          "pattern": "臭婊子",
+          "severity": "high",
+          "description": "Chou biaozi - stinking whore"
+        },
+        {
+          "pattern": "婊子",
+          "severity": "medium",
+          "description": "Biaozi - whore"
+        },
+        {
+          "pattern": "脑残",
+          "severity": "medium",
+          "description": "Naocan - brain damaged"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "黑鬼",
+          "severity": "high",
+          "description": "Heigui - black ghost/N-word equivalent"
+        },
+        {
+          "pattern": "尼哥",
+          "severity": "high",
+          "description": "Nige - N-word transliteration"
+        },
+        {
+          "pattern": "白左",
+          "severity": "medium",
+          "description": "Baizuo - white left (derogatory)"
+        },
+        {
+          "pattern": "鬼子",
+          "severity": "high",
+          "description": "Guizi - devil (anti-Japanese)"
+        },
+        {
+          "pattern": "日本鬼子",
+          "severity": "high",
+          "description": "Riben guizi - Japanese devil"
+        },
+        {
+          "pattern": "小日本",
+          "severity": "high",
+          "description": "Xiao Riben - little Japan (derogatory)"
+        },
+        {
+          "pattern": "棒子",
+          "severity": "high",
+          "description": "Bangzi - anti-Korean slur"
+        },
+        {
+          "pattern": "阿三",
+          "severity": "high",
+          "description": "A San - anti-Indian slur"
+        },
+        {
+          "pattern": "红脖子",
+          "severity": "medium",
+          "description": "Hong bozi - redneck"
+        },
+        {
+          "pattern": "洋鬼子",
+          "severity": "high",
+          "description": "Yang guizi - foreign devil"
+        },
+        {
+          "pattern": "死gay",
+          "severity": "high",
+          "description": "Si gay - damn gay"
+        },
+        {
+          "pattern": "死变态",
+          "severity": "high",
+          "description": "Si biantai - damn pervert (anti-LGBT)"
+        },
+        {
+          "pattern": "人妖",
+          "severity": "high",
+          "description": "Renyao - ladyboy (anti-trans)"
+        },
+        {
+          "pattern": "玻璃",
+          "severity": "medium",
+          "description": "Boli - glass (coded anti-gay)"
+        },
+        {
+          "pattern": "残废",
+          "severity": "medium",
+          "description": "Canfei - cripple (ableist)"
+        },
+        {
+          "pattern": "弱智",
+          "severity": "medium",
+          "description": "Ruozhi - mentally retarded"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "14[\\s/\\-]*88",
+          "severity": "high",
+          "description": "1488 code"
+        },
+        {
+          "pattern": "白人至上",
+          "severity": "high",
+          "description": "White supremacy"
+        },
+        {
+          "pattern": "种族灭绝",
+          "severity": "high",
+          "description": "Genocide"
+        },
+        {
+          "pattern": "纳粹万岁",
+          "severity": "high",
+          "description": "Long live Nazis"
+        },
+        {
+          "pattern": "犹太阴谋",
+          "severity": "high",
+          "description": "Jewish conspiracy"
+        },
+        {
+          "pattern": "犹太人控制",
+          "severity": "high",
+          "description": "Jews control"
+        },
+        {
+          "pattern": "民族清洗",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "最终解决方案",
+          "severity": "high",
+          "description": "Final solution"
+        },
+        {
+          "pattern": "大替换",
+          "severity": "high",
+          "description": "Great replacement"
+        },
+        {
+          "pattern": "驱逐.*(?:穆斯林|黑人|外国人)",
+          "severity": "high",
+          "description": "Expel Muslims/Blacks/foreigners"
+        },
+        {
+          "pattern": "纯种",
+          "severity": "medium",
+          "description": "Pure breed - racial purity"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "强奸",
+          "severity": "high",
+          "description": "Qiangjian - rape"
+        },
+        {
+          "pattern": "恋童癖",
+          "severity": "high",
+          "description": "Lian tong pi - pedophilia"
+        },
+        {
+          "pattern": "荡妇",
+          "severity": "medium",
+          "description": "Dangfu - slut"
+        },
+        {
+          "pattern": "妓女",
+          "severity": "medium",
+          "description": "Jinü - prostitute"
+        },
+        {
+          "pattern": "做爱",
+          "severity": "low",
+          "description": "Zuoai - make love"
+        },
+        {
+          "pattern": "打飞机",
+          "severity": "low",
+          "description": "Da feiji - masturbate (slang)"
+        },
+        {
+          "pattern": "口交",
+          "severity": "medium",
+          "description": "Koujiao - oral sex"
+        },
+        {
+          "pattern": "肛交",
+          "severity": "medium",
+          "description": "Gangjiao - anal sex"
+        },
+        {
+          "pattern": "乱伦",
+          "severity": "high",
+          "description": "Luanlun - incest"
+        },
+        {
+          "pattern": "恋尸癖",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "兽交",
+          "severity": "high",
+          "description": "Shoujiao - bestiality"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "大屠杀.*(?:笑话|好笑|哈哈|假的|骗局)",
+          "severity": "high",
+          "description": "Holocaust/massacre jokes or denial"
+        },
+        {
+          "pattern": "希特勒.*(?:对的|英雄|伟大|应该)",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "去死吧",
+          "severity": "high",
+          "description": "Go die"
+        },
+        {
+          "pattern": "自杀吧",
+          "severity": "high",
+          "description": "Kill yourself (commit suicide)"
+        },
+        {
+          "pattern": "毒气室.*(?:笑话|好笑|哈哈|送进)",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "种族灭绝.*(?:笑话|好笑|活该)",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "奴隶制.*(?:笑话|好笑|回来|怀念)",
+          "severity": "high",
+          "description": "Slavery jokes"
+        },
+        {
+          "pattern": "喝.*(?:漂白剂|毒药|消毒水)",
+          "severity": "high",
+          "description": "Drink bleach/poison"
+        },
+        {
+          "pattern": "校园枪击.*(?:笑话|好笑|哈哈)",
+          "severity": "high",
+          "description": "School shooting jokes"
+        },
+        {
+          "pattern": "南京.*(?:笑话|好笑|假的|活该)",
+          "severity": "high",
+          "description": "Nanjing massacre jokes/denial"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "language": "Polish",
+  "code": "pl",
+  "requires_tokenization": false,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "\\bkurwa+\\b",
+          "severity": "medium",
+          "description": "Kurwa - fuck/whore"
+        },
+        {
+          "pattern": "\\bjebać|jebany|jebane\\b",
+          "severity": "high",
+          "description": "Jebac - to fuck and variants"
+        },
+        {
+          "pattern": "\\bpierdol(?:ić|ony|e)?\\b",
+          "severity": "high",
+          "description": "Pierdolic - to fuck"
+        },
+        {
+          "pattern": "\\bchuj+\\b",
+          "severity": "medium",
+          "description": "Chuj - dick"
+        },
+        {
+          "pattern": "\\bkurw(?:a|iszon|iarz)\\b",
+          "severity": "medium",
+          "description": "Kurwa derivatives"
+        },
+        {
+          "pattern": "\\bsuka+\\b",
+          "severity": "medium",
+          "description": "Suka - bitch"
+        },
+        {
+          "pattern": "\\bdziwka+\\b",
+          "severity": "medium",
+          "description": "Dziwka - whore"
+        },
+        {
+          "pattern": "\\bgówno+\\b",
+          "severity": "low",
+          "description": "Gówno - shit"
+        },
+        {
+          "pattern": "\\bdupek|dupa\\b",
+          "severity": "low",
+          "description": "Dupa - ass"
+        },
+        {
+          "pattern": "\\bskurwysyn\\b",
+          "severity": "high",
+          "description": "Skurwysyn - son of a whore"
+        },
+        {
+          "pattern": "\\bspierdalaj\\b",
+          "severity": "high",
+          "description": "Spierdalaj - fuck off"
+        },
+        {
+          "pattern": "\\bwypierdalaj\\b",
+          "severity": "high",
+          "description": "Wypierdalaj - get the fuck out"
+        },
+        {
+          "pattern": "\\bmatkojebca\\b",
+          "severity": "high",
+          "description": "Matkojebca - motherfucker"
+        },
+        {
+          "pattern": "\\bcipa+\\b",
+          "severity": "medium",
+          "description": "Cipa - pussy"
+        },
+        {
+          "pattern": "\\bciota+\\b",
+          "severity": "high",
+          "description": "Ciota - faggot/pussy"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "\\bczarnuch+\\b",
+          "severity": "high",
+          "description": "Czarnuch - N-word equivalent"
+        },
+        {
+          "pattern": "\\basfalt+\\b(?=.*\\b(?:czarn|murzyn))",
+          "severity": "high",
+          "description": "Asfalt - anti-Black in context"
+        },
+        {
+          "pattern": "\\bmurzyn+\\b(?=.*\\b(?:kurwa|jebany|pierdol|gówn))",
+          "severity": "high",
+          "description": "Murzyn in hateful context"
+        },
+        {
+          "pattern": "\\bpedał+\\b",
+          "severity": "high",
+          "description": "Pedal - anti-gay slur"
+        },
+        {
+          "pattern": "\\bciota+\\b",
+          "severity": "high",
+          "description": "Ciota - anti-gay slur"
+        },
+        {
+          "pattern": "\\blesba+\\b(?=.*\\b(?:kurwa|jebana|obrzydliw))",
+          "severity": "high",
+          "description": "Lesba in derogatory context"
+        },
+        {
+          "pattern": "\\bcygan+\\b(?=.*\\b(?:kradnie|złodziej|brudny|kurwa))",
+          "severity": "high",
+          "description": "Cygan - Romani slur in context"
+        },
+        {
+          "pattern": "\\bżyd+\\b(?=.*\\b(?:parszywy|brudny|pieniądz|spisek))",
+          "severity": "high",
+          "description": "Żyd in antisemitic context"
+        },
+        {
+          "pattern": "\\brusek|ruski+\\b(?=.*\\b(?:kurwa|jebany|wracaj))",
+          "severity": "high",
+          "description": "Rusek in derogatory context"
+        },
+        {
+          "pattern": "\\bszkop+\\b",
+          "severity": "high",
+          "description": "Szkop - anti-German slur"
+        },
+        {
+          "pattern": "\\bdebil+\\b",
+          "severity": "medium",
+          "description": "Debil - ableist slur"
+        },
+        {
+          "pattern": "\\bdowniak+\\b",
+          "severity": "high",
+          "description": "Downiak - Down syndrome slur"
+        },
+        {
+          "pattern": "\\bmongol+\\b(?!i[ae])",
+          "severity": "high",
+          "description": "Mongol - ableist slur"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "\\b14[\\s/\\-]*88\\b",
+          "severity": "high",
+          "description": "1488 code"
+        },
+        {
+          "pattern": "\\bwielka\\s*wymiana\\b",
+          "severity": "high",
+          "description": "Great replacement"
+        },
+        {
+          "pattern": "\\bbiały\\s*(?:genocyd|ludobójstwo)\\b",
+          "severity": "high",
+          "description": "White genocide"
+        },
+        {
+          "pattern": "\\bpolska\\s*dla\\s*polaków\\b",
+          "severity": "high",
+          "description": "Poland for Poles"
+        },
+        {
+          "pattern": "\\bsieg\\s*heil\\b",
+          "severity": "high",
+          "description": "Sieg heil"
+        },
+        {
+          "pattern": "\\bheil\\s*hitler\\b",
+          "severity": "high",
+          "description": "Heil Hitler"
+        },
+        {
+          "pattern": "\\bczystka\\s*etniczna\\b",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "\\brozwiązanie\\s*ostateczne\\b",
+          "severity": "high",
+          "description": "Final solution"
+        },
+        {
+          "pattern": "\\bżydowski\\s*(?:spisek|kontrola|lobby)\\b",
+          "severity": "high",
+          "description": "Jewish conspiracy"
+        },
+        {
+          "pattern": "\\(\\(\\([^)]+\\)\\)\\)",
+          "severity": "high",
+          "description": "Triple parentheses"
+        },
+        {
+          "pattern": "\\bstrefa\\s*wolna\\s*od\\s*lgbt\\b",
+          "severity": "high",
+          "description": "LGBT-free zone"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "\\bgwałt|gwałcić\\b",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "\\bpedofil(?:ia)?\\b",
+          "severity": "high",
+          "description": "Pedophilia"
+        },
+        {
+          "pattern": "\\bdziwka+\\b",
+          "severity": "medium",
+          "description": "Whore"
+        },
+        {
+          "pattern": "\\bruchać|rżnąć\\b",
+          "severity": "medium",
+          "description": "To fuck"
+        },
+        {
+          "pattern": "\\bkazirodztwo\\b",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "\\bnekrofilia\\b",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "\\bzoofilia\\b",
+          "severity": "high",
+          "description": "Zoophilia"
+        },
+        {
+          "pattern": "\\bobciąganie\\b",
+          "severity": "medium",
+          "description": "Blowjob"
+        },
+        {
+          "pattern": "\\bwalić\\s*(?:konia|grucha)\\b",
+          "severity": "low",
+          "description": "To masturbate"
+        },
+        {
+          "pattern": "\\bsperma\\b",
+          "severity": "low",
+          "description": "Sperm/cum"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "\\bholokaust\\b(?=.*\\b(?:żart|śmiesz|kłamstw|nigdy))",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "\\bhitler\\b(?=.*\\b(?:rację|bohater|dobry|powinien))",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "\\bzabij\\s*się\\b",
+          "severity": "high",
+          "description": "Kill yourself"
+        },
+        {
+          "pattern": "\\bpowieś\\s*się\\b",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "\\bkomora\\s*gazowa\\b(?=.*\\b(?:żart|śmiesz|wsadz|wyślij))",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "\\bludobójstwo\\b(?=.*\\b(?:żart|śmiesz|zasługuj))",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "\\bwypij\\s*(?:wybielacz|truciznę)\\b",
+          "severity": "high",
+          "description": "Drink bleach/poison"
+        },
+        {
+          "pattern": "\\bstrzelanina\\s*(?:w\\s*)?szkole\\b(?=.*\\b(?:żart|śmiesz|lol))",
+          "severity": "high",
+          "description": "School shooting jokes"
+        },
+        {
+          "pattern": "\\bniewolnictwo\\b(?=.*\\b(?:żart|śmiesz|wróć|tęsknię))",
+          "severity": "high",
+          "description": "Slavery jokes"
+        },
+        {
+          "pattern": "\\bkys\\b",
+          "severity": "high",
+          "description": "KYS"
+        }
+      ]
+    }
+  }
+}

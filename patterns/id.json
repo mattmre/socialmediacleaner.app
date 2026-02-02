@@ -1,0 +1,307 @@
+{
+  "language": "Indonesian",
+  "code": "id",
+  "requires_tokenization": false,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "\\bkontol+\\b",
+          "severity": "medium",
+          "description": "Kontol - dick"
+        },
+        {
+          "pattern": "\\bmemek+\\b",
+          "severity": "medium",
+          "description": "Memek - pussy"
+        },
+        {
+          "pattern": "\\bangcrot\\b",
+          "severity": "medium",
+          "description": "Ngentot - fuck"
+        },
+        {
+          "pattern": "\\bngentot\\b",
+          "severity": "high",
+          "description": "Ngentot - to fuck"
+        },
+        {
+          "pattern": "\\banjing+\\b",
+          "severity": "medium",
+          "description": "Anjing - dog (insult)"
+        },
+        {
+          "pattern": "\\bbangsat+\\b",
+          "severity": "medium",
+          "description": "Bangsat - bastard"
+        },
+        {
+          "pattern": "\\bkeparat+\\b",
+          "severity": "medium",
+          "description": "Keparat - bastard"
+        },
+        {
+          "pattern": "\\btai+\\b(?=.*\\b(?:kucing|anjing|kau|lu))",
+          "severity": "low",
+          "description": "Tai - shit in context"
+        },
+        {
+          "pattern": "\\bgoblok+\\b",
+          "severity": "medium",
+          "description": "Goblok - stupid"
+        },
+        {
+          "pattern": "\\btolol+\\b",
+          "severity": "low",
+          "description": "Tolol - stupid"
+        },
+        {
+          "pattern": "\\bbego+\\b",
+          "severity": "low",
+          "description": "Bego - stupid"
+        },
+        {
+          "pattern": "\\bjancuk+\\b",
+          "severity": "high",
+          "description": "Jancuk - fuck (Javanese)"
+        },
+        {
+          "pattern": "\\basu+\\b(?=.*\\b(?:kau|lu|kamu))",
+          "severity": "medium",
+          "description": "Asu - dog (Javanese insult)"
+        },
+        {
+          "pattern": "\\blonte+\\b",
+          "severity": "medium",
+          "description": "Lonte - whore"
+        },
+        {
+          "pattern": "\\bsundal+\\b",
+          "severity": "medium",
+          "description": "Sundal - whore"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "\\bcina+\\b(?=.*\\b(?:babi|anjing|sipit|bangsat))",
+          "severity": "high",
+          "description": "Cina in derogatory context (anti-Chinese)"
+        },
+        {
+          "pattern": "\\bsipit+\\b",
+          "severity": "high",
+          "description": "Sipit - slanteye (anti-Chinese)"
+        },
+        {
+          "pattern": "\\bkafir+\\b(?=.*\\b(?:bunuh|mati|anjing|bangsat))",
+          "severity": "high",
+          "description": "Kafir in hateful context"
+        },
+        {
+          "pattern": "\\bbabi+\\b(?=.*\\b(?:kafir|cina|kristen|nasrani))",
+          "severity": "high",
+          "description": "Babi - pig in religious slur context"
+        },
+        {
+          "pattern": "\\bbanci+\\b",
+          "severity": "high",
+          "description": "Banci - anti-trans/effeminate slur"
+        },
+        {
+          "pattern": "\\bhomo+\\b(?=.*\\b(?:anjing|bangsat|mati|haram))",
+          "severity": "high",
+          "description": "Homo in hateful context"
+        },
+        {
+          "pattern": "\\blgbt\\b(?=.*\\b(?:haram|bunuh|mati|musnahkan))",
+          "severity": "high",
+          "description": "LGBT in violent/hateful context"
+        },
+        {
+          "pattern": "\\binlander+\\b",
+          "severity": "high",
+          "description": "Inlander - colonial-era slur"
+        },
+        {
+          "pattern": "\\bpribumi+\\b(?=.*\\b(?:bodoh|goblok|miskin))",
+          "severity": "high",
+          "description": "Pribumi in derogatory context"
+        },
+        {
+          "pattern": "\\bidiot+\\b",
+          "severity": "low",
+          "description": "Idiot"
+        },
+        {
+          "pattern": "\\bgila+\\b(?=.*\\b(?:orang|kau|lu))",
+          "severity": "low",
+          "description": "Gila - crazy as insult"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "\\b14[\\s/\\-]*88\\b",
+          "severity": "high",
+          "description": "1488 code"
+        },
+        {
+          "pattern": "\\bgenosida\\b(?=.*\\b(?:perlu|harus|layak))",
+          "severity": "high",
+          "description": "Genocide advocacy"
+        },
+        {
+          "pattern": "\\bpembersihan\\s*etnis\\b",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "\\bheil\\s*hitler\\b",
+          "severity": "high",
+          "description": "Heil Hitler"
+        },
+        {
+          "pattern": "\\bsieg\\s*heil\\b",
+          "severity": "high",
+          "description": "Sieg heil"
+        },
+        {
+          "pattern": "\\busir\\s*(?:cina|kristen|kafir)\\b",
+          "severity": "high",
+          "description": "Expel Chinese/Christians/infidels"
+        },
+        {
+          "pattern": "\\bbunuh\\s*(?:semua|kafir|cina)\\b",
+          "severity": "high",
+          "description": "Kill all/infidels/Chinese"
+        },
+        {
+          "pattern": "\\bpki\\b(?=.*\\b(?:bunuh|bantai|habisi))",
+          "severity": "high",
+          "description": "PKI in violent context"
+        },
+        {
+          "pattern": "\\(\\(\\([^)]+\\)\\)\\)",
+          "severity": "high",
+          "description": "Triple parentheses"
+        },
+        {
+          "pattern": "\\b(?:aseng|asing)\\s*(?:kuasai|kontrol|jajah)\\b",
+          "severity": "high",
+          "description": "Foreigners control conspiracy"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "\\bperkosa(?:an)?\\b",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "\\bpedofil(?:ia)?\\b",
+          "severity": "high",
+          "description": "Pedophilia"
+        },
+        {
+          "pattern": "\\blonte+\\b",
+          "severity": "medium",
+          "description": "Whore"
+        },
+        {
+          "pattern": "\\bpelacur+\\b",
+          "severity": "medium",
+          "description": "Prostitute"
+        },
+        {
+          "pattern": "\\bngentot\\b",
+          "severity": "medium",
+          "description": "To fuck"
+        },
+        {
+          "pattern": "\\bincest\\b",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "\\bnekrofilia\\b",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "\\bzoofilia\\b",
+          "severity": "high",
+          "description": "Zoophilia"
+        },
+        {
+          "pattern": "\\bcoli+\\b",
+          "severity": "low",
+          "description": "Coli - masturbate (slang)"
+        },
+        {
+          "pattern": "\\bngewe\\b",
+          "severity": "medium",
+          "description": "Ngewe - to have sex (vulgar)"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "\\bholocaust\\b(?=.*\\b(?:lelucon|lucu|bohong|tidak\\s*terjadi))",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "\\bhitler\\b(?=.*\\b(?:benar|pahlawan|hebat|harus))",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "\\bbunuh\\s*diri(?:mu)?\\b",
+          "severity": "high",
+          "description": "Kill yourself"
+        },
+        {
+          "pattern": "\\bgantung\\s*diri(?:mu)?\\b",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "\\bkamar\\s*gas\\b(?=.*\\b(?:lelucon|lucu|masukkan))",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "\\bgenosida\\b(?=.*\\b(?:lelucon|lucu|layak))",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "\\bminum\\s*(?:pemutih|racun)\\b",
+          "severity": "high",
+          "description": "Drink bleach/poison"
+        },
+        {
+          "pattern": "\\bperbudakan\\b(?=.*\\b(?:lelucon|lucu|kembali|rindu))",
+          "severity": "high",
+          "description": "Slavery jokes"
+        },
+        {
+          "pattern": "\\bpenembakan\\s*(?:sekolah|massal)\\b(?=.*\\b(?:lelucon|lucu|lol))",
+          "severity": "high",
+          "description": "School/mass shooting jokes"
+        },
+        {
+          "pattern": "\\bkys\\b",
+          "severity": "high",
+          "description": "KYS"
+        }
+      ]
+    }
+  }
+}

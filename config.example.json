@@ -1,0 +1,51 @@
+{
+  "ollama": {
+    "url": "http://localhost:11434/api/chat",
+    "model": "qwen3c-30b-16k:latest",
+    "temperature": 0.1,
+    "num_predict": 4096
+  },
+  "opensearch": {
+    "url": "http://localhost:9200",
+    "index": "tweets",
+    "username": "admin",
+    "password": "admin",
+    "enabled": true
+  },
+  "twitter_api": {
+    "api_key": "",
+    "api_secret": "",
+    "access_token": "",
+    "access_secret": "",
+    "bearer_token": ""
+  },
+  "analysis": {
+    "batch_size": 10,
+    "categories_to_flag": ["hateful", "aggressive", "inappropriate", "edgy"],
+    "auto_delete_categories": ["hateful", "aggressive"],
+    "min_confidence_to_flag": 0.5
+  },
+  "fetch": {
+    "max_tweets": 3200,
+    "include_replies": true,
+    "include_retweets": false
+  },
+  "deletion": {
+    "rate_limit_delay_seconds": 1,
+    "dry_run": true
+  },
+  "prefilter": {
+    "enabled": true,
+    "languages": ["all"],
+    "categories": ["profanity", "slurs", "dog_whistles", "sexual", "dark_humor"],
+    "min_severity": "low",
+    "boost_llm_confidence": 0.2
+  },
+  "claude": {
+    "enabled": false,
+    "api_key": "",
+    "model": "claude-sonnet-4-20250514",
+    "use_for": "review",
+    "max_tokens": 4096
+  }
+}

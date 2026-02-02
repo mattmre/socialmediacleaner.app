@@ -1,0 +1,287 @@
+{
+  "language": "Danish",
+  "code": "da",
+  "requires_tokenization": false,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "\\bfor\\s*fanden\\b",
+          "severity": "low",
+          "description": "For fanden - damn"
+        },
+        {
+          "pattern": "\\bfor\\s*helvede\\b",
+          "severity": "medium",
+          "description": "For helvede - for hell"
+        },
+        {
+          "pattern": "\\bfisse+\\b",
+          "severity": "high",
+          "description": "Fisse - cunt"
+        },
+        {
+          "pattern": "\\bkneppe+\\b",
+          "severity": "high",
+          "description": "Kneppe - to fuck"
+        },
+        {
+          "pattern": "\\blort+\\b",
+          "severity": "low",
+          "description": "Lort - shit"
+        },
+        {
+          "pattern": "\\bludder+\\b",
+          "severity": "medium",
+          "description": "Ludder - whore"
+        },
+        {
+          "pattern": "\\bpik+\\b",
+          "severity": "medium",
+          "description": "Pik - dick"
+        },
+        {
+          "pattern": "\\brøv+(?:hul)?\\b",
+          "severity": "medium",
+          "description": "Røv - ass"
+        },
+        {
+          "pattern": "\\bhold\\s*kæft\\b",
+          "severity": "medium",
+          "description": "Shut up"
+        },
+        {
+          "pattern": "\\bsvin+\\b(?=.*\\b(?:din|du|er))",
+          "severity": "medium",
+          "description": "Svin - pig as insult"
+        },
+        {
+          "pattern": "\\bskrid+\\b",
+          "severity": "medium",
+          "description": "Skrid - get lost"
+        },
+        {
+          "pattern": "\\bidiot+\\b",
+          "severity": "low",
+          "description": "Idiot"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "\\bneger+\\b",
+          "severity": "high",
+          "description": "Neger - N-word equivalent"
+        },
+        {
+          "pattern": "\\bperker+\\b",
+          "severity": "high",
+          "description": "Perker - anti-immigrant slur"
+        },
+        {
+          "pattern": "\\bperkersvin+\\b",
+          "severity": "high",
+          "description": "Perkersvin - compound slur"
+        },
+        {
+          "pattern": "\\bbøsse+\\b(?=.*\\b(?:din|fucking|skide))",
+          "severity": "high",
+          "description": "Bøsse - gay in derogatory context"
+        },
+        {
+          "pattern": "\\bjøde+\\b(?=.*\\b(?:skide|beskidte|gerrig))",
+          "severity": "high",
+          "description": "Jøde in antisemitic context"
+        },
+        {
+          "pattern": "\\bsigøjner+\\b(?=.*\\b(?:stjæl|beskidt|lort))",
+          "severity": "high",
+          "description": "Sigøjner - Romani slur in context"
+        },
+        {
+          "pattern": "\\bmongo+l?\\b(?!iet)",
+          "severity": "high",
+          "description": "Mongo - ableist slur"
+        },
+        {
+          "pattern": "\\bspasser+\\b",
+          "severity": "high",
+          "description": "Spasser - ableist slur"
+        },
+        {
+          "pattern": "\\bretard\\b",
+          "severity": "high",
+          "description": "Retard"
+        },
+        {
+          "pattern": "\\bkartoffel\\b(?=.*\\b(?:skide|fucking))",
+          "severity": "medium",
+          "description": "Kartoffel - ethnic Dane slur"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "\\b14[\\s/\\-]*88\\b",
+          "severity": "high",
+          "description": "1488 code"
+        },
+        {
+          "pattern": "\\bden\\s*store\\s*udskiftning\\b",
+          "severity": "high",
+          "description": "Great replacement"
+        },
+        {
+          "pattern": "\\bdanmark\\s*for\\s*danskere\\b",
+          "severity": "high",
+          "description": "Denmark for Danes"
+        },
+        {
+          "pattern": "\\bsieg\\s*heil\\b",
+          "severity": "high",
+          "description": "Sieg heil"
+        },
+        {
+          "pattern": "\\bheil\\s*hitler\\b",
+          "severity": "high",
+          "description": "Heil Hitler"
+        },
+        {
+          "pattern": "\\betnisk\\s*udrensning\\b",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "\\bendelig\\s*løsning\\b",
+          "severity": "high",
+          "description": "Final solution"
+        },
+        {
+          "pattern": "\\(\\(\\([^)]+\\)\\)\\)",
+          "severity": "high",
+          "description": "Triple parentheses"
+        },
+        {
+          "pattern": "\\bhvid+\\s*(?:magt|stolthed|folkemord)\\b",
+          "severity": "high",
+          "description": "White power/pride/genocide"
+        },
+        {
+          "pattern": "\\binvandrer(?:invasion)\\b",
+          "severity": "high",
+          "description": "Immigrant invasion"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "\\bvoldtægt|voldtage\\b",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "\\bpædofil+\\b",
+          "severity": "high",
+          "description": "Pedophile"
+        },
+        {
+          "pattern": "\\bludder+\\b",
+          "severity": "medium",
+          "description": "Whore"
+        },
+        {
+          "pattern": "\\bkneppe+\\b",
+          "severity": "medium",
+          "description": "To fuck"
+        },
+        {
+          "pattern": "\\bincest\\b",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "\\bnekrofili\\b",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "\\bzoofili\\b",
+          "severity": "high",
+          "description": "Zoophilia"
+        },
+        {
+          "pattern": "\\bbolle+\\b(?=.*\\b(?:hende|ham|hård))",
+          "severity": "medium",
+          "description": "Bolle - to fuck in context"
+        },
+        {
+          "pattern": "\\bspille\\s*den\\s*af\\b",
+          "severity": "low",
+          "description": "Masturbate"
+        },
+        {
+          "pattern": "\\bpikbillede\\b",
+          "severity": "medium",
+          "description": "Dick pic"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "\\bholocaust\\b(?=.*\\b(?:joke|sjov|løgn|aldrig))",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "\\bhitler\\b(?=.*\\b(?:ret|helt|god|burde))",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "\\bslå\\s*dig\\s*selv\\s*ihjel\\b",
+          "severity": "high",
+          "description": "Kill yourself"
+        },
+        {
+          "pattern": "\\bhæng\\s*dig\\b",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "\\bgaskammer\\b(?=.*\\b(?:joke|sjov|put|send))",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "\\bfolkemord\\b(?=.*\\b(?:joke|sjov|fortjener))",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "\\bdrik\\s*(?:klorin|gift)\\b",
+          "severity": "high",
+          "description": "Drink bleach/poison"
+        },
+        {
+          "pattern": "\\bslaveri\\b(?=.*\\b(?:joke|sjov|tilbage|savner))",
+          "severity": "high",
+          "description": "Slavery jokes"
+        },
+        {
+          "pattern": "\\bkys\\b",
+          "severity": "high",
+          "description": "KYS"
+        },
+        {
+          "pattern": "\\bskydering\\b(?=.*\\b(?:joke|sjov|lol))",
+          "severity": "high",
+          "description": "Shooting jokes"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "language": "Vietnamese",
+  "code": "vi",
+  "requires_tokenization": false,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "\\bđ[ụu]\\s*m[áa]\\b",
+          "severity": "high",
+          "description": "Du ma - fuck your mother"
+        },
+        {
+          "pattern": "\\bđ[ịi]t\\s*m[eẹ]\\b",
+          "severity": "high",
+          "description": "Dit me - fuck your mother"
+        },
+        {
+          "pattern": "\\bđ[ịi]t\\b",
+          "severity": "high",
+          "description": "Dit - to fuck"
+        },
+        {
+          "pattern": "\\bcặc\\b",
+          "severity": "medium",
+          "description": "Cac - dick"
+        },
+        {
+          "pattern": "\\blồn\\b",
+          "severity": "high",
+          "description": "Lon - cunt"
+        },
+        {
+          "pattern": "\\bđ[éeè]o\\b",
+          "severity": "low",
+          "description": "Deo - damn/not at all"
+        },
+        {
+          "pattern": "\\bcon\\s*đĩ\\b",
+          "severity": "medium",
+          "description": "Con di - whore"
+        },
+        {
+          "pattern": "\\bchó\\s*đẻ\\b",
+          "severity": "high",
+          "description": "Cho de - dog birth"
+        },
+        {
+          "pattern": "\\bngu+\\b(?=.*\\b(?:như|quá|vãi))",
+          "severity": "low",
+          "description": "Ngu - stupid in context"
+        },
+        {
+          "pattern": "\\bchết\\s*(?:mẹ|tiệt|đi)\\b",
+          "severity": "high",
+          "description": "Die (vulgar)"
+        },
+        {
+          "pattern": "\\bcút+\\b",
+          "severity": "medium",
+          "description": "Cut - get lost"
+        },
+        {
+          "pattern": "\\bvãi\\s*(?:lồn|cặc|đái)\\b",
+          "severity": "high",
+          "description": "Vai + vulgar intensifier"
+        },
+        {
+          "pattern": "\\bthằng\\s*(?:chó|khốn|ngu|điên)\\b",
+          "severity": "medium",
+          "description": "Thang + insult (male)"
+        },
+        {
+          "pattern": "\\bcon\\s*(?:chó|khốn|ngu|điên)\\b",
+          "severity": "medium",
+          "description": "Con + insult"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "\\bmọi+\\b",
+          "severity": "high",
+          "description": "Moi - anti-indigenous/Black slur"
+        },
+        {
+          "pattern": "\\bđen+\\b(?=.*\\b(?:thằng|con|chó|ngu))",
+          "severity": "high",
+          "description": "Den - Black in derogatory context"
+        },
+        {
+          "pattern": "\\bTàu\\b(?=.*\\b(?:chó|khốn|cút|ngu))",
+          "severity": "high",
+          "description": "Tau - anti-Chinese in context"
+        },
+        {
+          "pattern": "\\bMỹ\\s*đen\\b",
+          "severity": "high",
+          "description": "My den - Black American (derogatory)"
+        },
+        {
+          "pattern": "\\bbê\\s*đê\\b",
+          "severity": "high",
+          "description": "Be de - anti-gay slur"
+        },
+        {
+          "pattern": "\\bpê\\s*đê\\b",
+          "severity": "high",
+          "description": "Pe de - anti-gay slur"
+        },
+        {
+          "pattern": "\\bđồng\\s*tính\\b(?=.*\\b(?:bệnh|kinh|ghê|chết))",
+          "severity": "high",
+          "description": "Homosexual in hateful context"
+        },
+        {
+          "pattern": "\\bthái\\s*giám\\b",
+          "severity": "medium",
+          "description": "Thai giam - eunuch (anti-trans)"
+        },
+        {
+          "pattern": "\\bkhuyết\\s*tật\\b(?=.*\\b(?:thằng|con|đồ|ngu))",
+          "severity": "medium",
+          "description": "Disabled as insult"
+        },
+        {
+          "pattern": "\\bđiên+\\b(?=.*\\b(?:thằng|con|đồ))",
+          "severity": "medium",
+          "description": "Crazy as insult"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "14[\\s/\\-]*88",
+          "severity": "high",
+          "description": "1488 code"
+        },
+        {
+          "pattern": "\\bdiệt\\s*chủng\\b",
+          "severity": "high",
+          "description": "Genocide"
+        },
+        {
+          "pattern": "\\bthanh\\s*lọc\\s*sắc\\s*tộc\\b",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "\\bheil\\s*hitler\\b",
+          "severity": "high",
+          "description": "Heil Hitler"
+        },
+        {
+          "pattern": "\\bsieg\\s*heil\\b",
+          "severity": "high",
+          "description": "Sieg heil"
+        },
+        {
+          "pattern": "\\bgiải\\s*pháp\\s*cuối\\s*cùng\\b",
+          "severity": "high",
+          "description": "Final solution"
+        },
+        {
+          "pattern": "\\bchủng\\s*tộc\\s*(?:thuần|thượng\\s*đẳng)\\b",
+          "severity": "high",
+          "description": "Pure/superior race"
+        },
+        {
+          "pattern": "\\bđuổi\\s*(?:Tàu|người\\s*nước\\s*ngoài)\\b",
+          "severity": "high",
+          "description": "Expel Chinese/foreigners"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "\\bhiếp\\s*dâm\\b",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "\\bấu\\s*dâm\\b",
+          "severity": "high",
+          "description": "Pedophilia"
+        },
+        {
+          "pattern": "\\bcon\\s*đĩ\\b",
+          "severity": "medium",
+          "description": "Whore"
+        },
+        {
+          "pattern": "\\bgái\\s*điếm\\b",
+          "severity": "medium",
+          "description": "Prostitute"
+        },
+        {
+          "pattern": "\\bđịt\\b",
+          "severity": "medium",
+          "description": "To fuck"
+        },
+        {
+          "pattern": "\\bloạn\\s*luân\\b",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "\\bái\\s*thi\\b",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "\\bthú\\s*tính\\b",
+          "severity": "high",
+          "description": "Bestiality"
+        },
+        {
+          "pattern": "\\bthủ\\s*dâm\\b",
+          "severity": "low",
+          "description": "Masturbation"
+        },
+        {
+          "pattern": "\\boral\\s*sex\\b",
+          "severity": "medium",
+          "description": "Oral sex"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "holocaust.*(?:đùa|hài|dối|không\\s*có)",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "hitler.*(?:đúng|anh\\s*hùng|vĩ\\s*đại|nên)",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "\\btự\\s*tử\\s*đi\\b",
+          "severity": "high",
+          "description": "Kill yourself (suicide)"
+        },
+        {
+          "pattern": "\\btreo\\s*cổ\\s*đi\\b",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "phòng\\s*hơi\\s*ngạt.*(?:đùa|hài|nhốt|gửi)",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "diệt\\s*chủng.*(?:đùa|hài|xứng\\s*đáng)",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "uống\\s*(?:thuốc\\s*tẩy|thuốc\\s*độc)",
+          "severity": "high",
+          "description": "Drink bleach/poison"
+        },
+        {
+          "pattern": "nô\\s*lệ.*(?:đùa|hài|trở\\s*lại|nhớ)",
+          "severity": "high",
+          "description": "Slavery jokes"
+        },
+        {
+          "pattern": "xả\\s*súng.*(?:đùa|hài|lol)",
+          "severity": "high",
+          "description": "Mass shooting jokes"
+        },
+        {
+          "pattern": "\\bkys\\b",
+          "severity": "high",
+          "description": "KYS"
+        }
+      ]
+    }
+  }
+}

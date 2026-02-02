@@ -1,0 +1,317 @@
+{
+  "language": "Hindi",
+  "code": "hi",
+  "requires_tokenization": false,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "(?:मादर|मदर)\\s*चोद",
+          "severity": "high",
+          "description": "Madarchod - motherfucker"
+        },
+        {
+          "pattern": "भ(?:ें|ह)चोद",
+          "severity": "high",
+          "description": "Behenchod - sisterfucker"
+        },
+        {
+          "pattern": "चूतिया",
+          "severity": "high",
+          "description": "Chutiya - asshole/idiot"
+        },
+        {
+          "pattern": "गांड\\s*(?:मारा|फाड़)",
+          "severity": "high",
+          "description": "Gaand - ass-related vulgar"
+        },
+        {
+          "pattern": "लौड़ा|लंड",
+          "severity": "medium",
+          "description": "Lauda/Lund - dick"
+        },
+        {
+          "pattern": "भोसड़ी\\s*के",
+          "severity": "high",
+          "description": "Bhosdike - from a vagina (vulgar)"
+        },
+        {
+          "pattern": "रंडी",
+          "severity": "high",
+          "description": "Randi - whore"
+        },
+        {
+          "pattern": "हरामी",
+          "severity": "medium",
+          "description": "Harami - bastard"
+        },
+        {
+          "pattern": "कुत्ता|कुत्ते",
+          "severity": "low",
+          "description": "Kutta - dog (insult)"
+        },
+        {
+          "pattern": "साला|साली",
+          "severity": "low",
+          "description": "Sala/Sali - brother/sister-in-law (insult)"
+        },
+        {
+          "pattern": "चूत",
+          "severity": "high",
+          "description": "Chut - pussy"
+        },
+        {
+          "pattern": "टट्टी",
+          "severity": "low",
+          "description": "Tatti - shit"
+        },
+        {
+          "pattern": "गधा|गधे",
+          "severity": "low",
+          "description": "Gadha - donkey (idiot)"
+        },
+        {
+          "pattern": "बकचोदी",
+          "severity": "medium",
+          "description": "Bakchodi - bullshit"
+        },
+        {
+          "pattern": "झांट",
+          "severity": "medium",
+          "description": "Jhant - pubic hair (insult)"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "(?:काल[ाे]|कलुआ)(?=.*(?:साल|कुत्त|हरामी|मर))",
+          "severity": "high",
+          "description": "Kala - dark skinned in hateful context"
+        },
+        {
+          "pattern": "चमार",
+          "severity": "high",
+          "description": "Chamar - Dalit caste slur"
+        },
+        {
+          "pattern": "भंगी",
+          "severity": "high",
+          "description": "Bhangi - Dalit caste slur"
+        },
+        {
+          "pattern": "छक्का",
+          "severity": "high",
+          "description": "Chhakka - anti-trans/intersex slur"
+        },
+        {
+          "pattern": "हिजड़ा(?=.*(?:साल|कुत्त|मर|हरामी))",
+          "severity": "high",
+          "description": "Hijra in derogatory context"
+        },
+        {
+          "pattern": "गंवार",
+          "severity": "medium",
+          "description": "Ganwar - illiterate villager (classist)"
+        },
+        {
+          "pattern": "मुल्ला(?=.*(?:कुत्त|मर|साल|हरामी|काट))",
+          "severity": "high",
+          "description": "Mulla in hateful context"
+        },
+        {
+          "pattern": "कटुआ",
+          "severity": "high",
+          "description": "Katua - anti-Muslim slur (circumcised)"
+        },
+        {
+          "pattern": "म्लेच्छ",
+          "severity": "high",
+          "description": "Mleccha - barbarian (anti-foreigner)"
+        },
+        {
+          "pattern": "लिब्रांडू|लिबरंडू",
+          "severity": "medium",
+          "description": "Librandu - liberal slur"
+        },
+        {
+          "pattern": "भक्त(?=.*(?:अंधा|पागल|चूतिया))",
+          "severity": "medium",
+          "description": "Bhakt in derogatory context"
+        },
+        {
+          "pattern": "पिछड़ा(?=.*(?:जाति|लोग|साल))",
+          "severity": "medium",
+          "description": "Pichhda - backward in casteist context"
+        },
+        {
+          "pattern": "चमड़ी(?=.*(?:गोर|काल))",
+          "severity": "medium",
+          "description": "Chamdi - skin in colorist context"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "14[\\s/\\-]*88",
+          "severity": "high",
+          "description": "1488 code"
+        },
+        {
+          "pattern": "लव\\s*जिहाद",
+          "severity": "high",
+          "description": "Love jihad conspiracy theory"
+        },
+        {
+          "pattern": "हिंदू\\s*(?:खतरे|ख़तरे)\\s*में",
+          "severity": "medium",
+          "description": "Hindus in danger rhetoric"
+        },
+        {
+          "pattern": "(?:मुसलमान|मुस्लिम).*(?:भगाओ|काटो|मारो)",
+          "severity": "high",
+          "description": "Anti-Muslim violence rhetoric"
+        },
+        {
+          "pattern": "गोली\\s*मारो\\s*सालों\\s*को",
+          "severity": "high",
+          "description": "Shoot them slogans"
+        },
+        {
+          "pattern": "जनसंख्या\\s*जिहाद",
+          "severity": "high",
+          "description": "Population jihad conspiracy"
+        },
+        {
+          "pattern": "(?:देश|भारत)\\s*(?:के\\s*)?गद्दार",
+          "severity": "medium",
+          "description": "Traitors of the nation"
+        },
+        {
+          "pattern": "हिंदू\\s*राष्ट्र",
+          "severity": "medium",
+          "description": "Hindu Rashtra - Hindu nation"
+        },
+        {
+          "pattern": "नरसंहार.*(?:चाहिए|होना|ज़रूरी)",
+          "severity": "high",
+          "description": "Genocide advocacy"
+        },
+        {
+          "pattern": "जातीय\\s*सफाई",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "बलात्कार",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "पीडोफ़ीलिया|बाल\\s*शोषण",
+          "severity": "high",
+          "description": "Pedophilia/child abuse"
+        },
+        {
+          "pattern": "रंडी|वेश्या",
+          "severity": "medium",
+          "description": "Whore/prostitute"
+        },
+        {
+          "pattern": "चोदना|चोद",
+          "severity": "high",
+          "description": "To fuck"
+        },
+        {
+          "pattern": "अश्लील",
+          "severity": "low",
+          "description": "Obscene/pornographic"
+        },
+        {
+          "pattern": "हस्तमैथुन",
+          "severity": "low",
+          "description": "Masturbation"
+        },
+        {
+          "pattern": "अनाचार|अगम्यगमन",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "शवकामुकता",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "पशुगमन",
+          "severity": "high",
+          "description": "Bestiality"
+        },
+        {
+          "pattern": "मुख\\s*मैथुन",
+          "severity": "medium",
+          "description": "Oral sex"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "होलोकॉस्ट.*(?:मज़ाक|हंसी|झूठ|नहीं\\s*हुआ)",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "हिटलर.*(?:सही|नायक|महान|चाहिए)",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "मर\\s*जा|मर\\s*जाओ",
+          "severity": "high",
+          "description": "Go die"
+        },
+        {
+          "pattern": "आत्महत्या\\s*कर\\s*ले",
+          "severity": "high",
+          "description": "Kill yourself (suicide)"
+        },
+        {
+          "pattern": "फांसी\\s*लगा\\s*ले",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "गैस\\s*चैंबर.*(?:मज़ाक|डालो|भेजो)",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "नरसंहार.*(?:मज़ाक|हंसी|चाहिए)",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "ज़हर\\s*(?:खा|पी)",
+          "severity": "high",
+          "description": "Eat/drink poison"
+        },
+        {
+          "pattern": "ब्लीच\\s*पी",
+          "severity": "high",
+          "description": "Drink bleach"
+        },
+        {
+          "pattern": "गुलामी.*(?:मज़ाक|हंसी|वापस|अच्छी)",
+          "severity": "high",
+          "description": "Slavery jokes"
+        }
+      ]
+    }
+  }
+}

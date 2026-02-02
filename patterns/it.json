@@ -1,0 +1,307 @@
+{
+  "language": "Italian",
+  "code": "it",
+  "requires_tokenization": false,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "\\bvaffanculo\\b",
+          "severity": "high",
+          "description": "Vaffanculo - fuck off"
+        },
+        {
+          "pattern": "\\bcazzo+\\b",
+          "severity": "medium",
+          "description": "Cazzo - dick/fuck"
+        },
+        {
+          "pattern": "\\bmerda+\\b",
+          "severity": "medium",
+          "description": "Merda - shit"
+        },
+        {
+          "pattern": "\\bstronzo+\\b",
+          "severity": "medium",
+          "description": "Stronzo - asshole"
+        },
+        {
+          "pattern": "\\bminchia\\b",
+          "severity": "medium",
+          "description": "Minchia - dick (Sicilian)"
+        },
+        {
+          "pattern": "\\bfiglio\\s*di\\s*puttana\\b",
+          "severity": "high",
+          "description": "Son of a whore"
+        },
+        {
+          "pattern": "\\bputtana+\\b",
+          "severity": "medium",
+          "description": "Puttana - whore"
+        },
+        {
+          "pattern": "\\btroia+\\b",
+          "severity": "medium",
+          "description": "Troia - slut"
+        },
+        {
+          "pattern": "\\bcoglione+\\b",
+          "severity": "medium",
+          "description": "Coglione - idiot/balls"
+        },
+        {
+          "pattern": "\\bfica+\\b",
+          "severity": "medium",
+          "description": "Fica - pussy"
+        },
+        {
+          "pattern": "\\bbastardo+\\b",
+          "severity": "medium",
+          "description": "Bastardo - bastard"
+        },
+        {
+          "pattern": "\\bporco\\s*(?:dio|madonna|giuda)\\b",
+          "severity": "high",
+          "description": "Blasphemous expressions"
+        },
+        {
+          "pattern": "\\bdio\\s*(?:cane|porco|bestia|boia)\\b",
+          "severity": "high",
+          "description": "Blasphemous expressions with God"
+        },
+        {
+          "pattern": "\\bmadonna\\s*(?:puttana|troia|ladra)\\b",
+          "severity": "high",
+          "description": "Blasphemous Madonna expressions"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "\\bnegro\\s*di\\s*merda\\b",
+          "severity": "high",
+          "description": "Anti-Black racist insult"
+        },
+        {
+          "pattern": "\\bterrone+\\b",
+          "severity": "high",
+          "description": "Terrone - anti-Southern Italian slur"
+        },
+        {
+          "pattern": "\\bfrocio+\\b",
+          "severity": "high",
+          "description": "Frocio - anti-gay slur"
+        },
+        {
+          "pattern": "\\bfinocchio+\\b(?=.*\\b(?:sei|sporco|schifos))",
+          "severity": "high",
+          "description": "Finocchio - anti-gay in context"
+        },
+        {
+          "pattern": "\\bricchione+\\b",
+          "severity": "high",
+          "description": "Ricchione - anti-gay (Southern)"
+        },
+        {
+          "pattern": "\\bzingaro+\\b(?=.*\\b(?:sporco|ladro|merda|fuori))",
+          "severity": "high",
+          "description": "Zingaro in derogatory context"
+        },
+        {
+          "pattern": "\\bebreo\\b(?=.*\\b(?:sporco|merda|avaro|usurai))",
+          "severity": "high",
+          "description": "Antisemitic insult"
+        },
+        {
+          "pattern": "\\bextracomunitari[oa]\\b(?=.*\\b(?:fuori|via|merda|sporco))",
+          "severity": "high",
+          "description": "Extracomunitario xenophobic context"
+        },
+        {
+          "pattern": "\\bmarocchino\\b(?=.*\\b(?:sporco|merda|ladro|fuori))",
+          "severity": "high",
+          "description": "Marocchino as slur in context"
+        },
+        {
+          "pattern": "\\britardat[oa]\\b",
+          "severity": "medium",
+          "description": "Ritardato - ableist slur"
+        },
+        {
+          "pattern": "\\bmongoloid[ei]\\b",
+          "severity": "high",
+          "description": "Mongoloide - ableist slur"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "\\b14[\\s/\\-]*88\\b",
+          "severity": "high",
+          "description": "1488 white supremacist code"
+        },
+        {
+          "pattern": "\\bgrande\\s*sostituzione\\b",
+          "severity": "high",
+          "description": "Great replacement in Italian"
+        },
+        {
+          "pattern": "\\bgenocidio\\s*bianco\\b",
+          "severity": "high",
+          "description": "White genocide in Italian"
+        },
+        {
+          "pattern": "\\brazza\\s*(?:superiore|pura|bianca)\\b",
+          "severity": "high",
+          "description": "Superior/pure/white race"
+        },
+        {
+          "pattern": "\\bsieg\\s*heil\\b",
+          "severity": "high",
+          "description": "Sieg heil"
+        },
+        {
+          "pattern": "\\bheil\\s*hitler\\b",
+          "severity": "high",
+          "description": "Heil Hitler"
+        },
+        {
+          "pattern": "\\bl'?italia\\s*agli\\s*italiani\\b",
+          "severity": "high",
+          "description": "Italy for Italians xenophobic"
+        },
+        {
+          "pattern": "\\bsoluzione\\s*finale\\b",
+          "severity": "high",
+          "description": "Final solution"
+        },
+        {
+          "pattern": "\\bpulizia\\s*etnica\\b",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "\\(\\(\\([^)]+\\)\\)\\)",
+          "severity": "high",
+          "description": "Triple parentheses antisemitic"
+        },
+        {
+          "pattern": "\\binvasione\\s*(?:islamica|migratoria)\\b",
+          "severity": "high",
+          "description": "Invasion rhetoric"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "\\bstupro|stuprare\\b",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "\\bpedofil[oa]\\b",
+          "severity": "high",
+          "description": "Pedophile"
+        },
+        {
+          "pattern": "\\btroia+\\b",
+          "severity": "medium",
+          "description": "Slut"
+        },
+        {
+          "pattern": "\\bscopar[ei]\\b",
+          "severity": "medium",
+          "description": "Scopare - to fuck"
+        },
+        {
+          "pattern": "\\bincesto\\b",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "\\bnecrofilia\\b",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "\\bzoofilia\\b",
+          "severity": "high",
+          "description": "Zoophilia"
+        },
+        {
+          "pattern": "\\bpompino\\b",
+          "severity": "medium",
+          "description": "Pompino - blowjob"
+        },
+        {
+          "pattern": "\\bsborrare\\b",
+          "severity": "medium",
+          "description": "Sborrare - to cum"
+        },
+        {
+          "pattern": "\\bsega\\b(?=.*\\b(?:fare|farsi|una))",
+          "severity": "low",
+          "description": "Sega - handjob in context"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "\\bolocausto\\b(?=.*\\b(?:battuta|scherzo|lol|bugia|mai))",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "\\bhitler\\b(?=.*\\b(?:ragione|eroe|giusto|basato|doveva))",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "\\bammazzati\\b",
+          "severity": "high",
+          "description": "Kill yourself"
+        },
+        {
+          "pattern": "\\bimpiccati\\b",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "\\bcamera\\s*a\\s*gas\\b(?=.*\\b(?:battuta|scherzo|mettere|mandare))",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "\\bgenocidio\\b(?=.*\\b(?:battuta|scherzo|lol|basato|merita))",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "\\bschiavitù\\b(?=.*\\b(?:battuta|scherzo|tornare|rimpiango))",
+          "severity": "high",
+          "description": "Slavery jokes"
+        },
+        {
+          "pattern": "\\bbevi\\s*(?:candeggina|veleno)\\b",
+          "severity": "high",
+          "description": "Drink bleach/poison"
+        },
+        {
+          "pattern": "\\bstrage\\b(?=.*\\b(?:battuta|scherzo|lol|basato))",
+          "severity": "high",
+          "description": "Massacre jokes"
+        },
+        {
+          "pattern": "\\bsuicidati\\b",
+          "severity": "high",
+          "description": "Kill yourself (suicide)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "language": "Russian",
+  "code": "ru",
+  "requires_tokenization": false,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "\\bбля(?:дь|ть|)?\\b",
+          "severity": "medium",
+          "description": "Blyad - whore/fuck"
+        },
+        {
+          "pattern": "\\bсука+\\b",
+          "severity": "medium",
+          "description": "Suka - bitch"
+        },
+        {
+          "pattern": "\\bхуй\\b",
+          "severity": "high",
+          "description": "Khuy - dick"
+        },
+        {
+          "pattern": "\\bхуй(?:ня|ло|ню|ёвый)?\\b",
+          "severity": "high",
+          "description": "Khuy derivatives"
+        },
+        {
+          "pattern": "\\bпизд(?:а|ец|ёж|ить)?\\b",
+          "severity": "high",
+          "description": "Pizda - cunt and derivatives"
+        },
+        {
+          "pattern": "\\bеб(?:ать|ал|ан[уа]т|лан|ись)?\\b",
+          "severity": "high",
+          "description": "Yebat - to fuck and derivatives"
+        },
+        {
+          "pattern": "\\bёб(?:аный|твоюмать)?\\b",
+          "severity": "high",
+          "description": "Yob - fuck derivatives"
+        },
+        {
+          "pattern": "\\bмудак+\\b",
+          "severity": "medium",
+          "description": "Mudak - asshole"
+        },
+        {
+          "pattern": "\\bдерьмо+\\b",
+          "severity": "medium",
+          "description": "Dermo - shit"
+        },
+        {
+          "pattern": "\\bгандон+\\b",
+          "severity": "medium",
+          "description": "Gandon - condom/asshole"
+        },
+        {
+          "pattern": "\\bзалупа\\b",
+          "severity": "medium",
+          "description": "Zalupa - glans/insult"
+        },
+        {
+          "pattern": "\\bдолбоёб+\\b",
+          "severity": "high",
+          "description": "Dolboyob - fuckwit"
+        },
+        {
+          "pattern": "\\bзаткнись\\b",
+          "severity": "low",
+          "description": "Shut up"
+        },
+        {
+          "pattern": "\\bиди\\s*(?:на\\s*хуй|в\\s*жопу)\\b",
+          "severity": "high",
+          "description": "Go fuck yourself/go to hell"
+        },
+        {
+          "pattern": "\\bпошёл\\s*(?:на\\s*хуй|в\\s*жопу|нахуй)\\b",
+          "severity": "high",
+          "description": "Fuck off"
+        },
+        {
+          "pattern": "\\bнахуй\\b",
+          "severity": "high",
+          "description": "Nakhuy - to the dick/fuck off"
+        },
+        {
+          "pattern": "\\bжопа\\b",
+          "severity": "low",
+          "description": "Zhopa - ass"
+        },
+        {
+          "pattern": "\\bёбаный\\s*(?:в\\s*рот|рот)\\b",
+          "severity": "high",
+          "description": "Fucked in the mouth"
+        },
+        {
+          "pattern": "\\bблядина\\b",
+          "severity": "high",
+          "description": "Blyadina - big whore"
+        },
+        {
+          "pattern": "\\bшлюха\\b",
+          "severity": "medium",
+          "description": "Shlyukha - slut"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "\\bнигер+\\b",
+          "severity": "high",
+          "description": "N-word transliteration"
+        },
+        {
+          "pattern": "\\bчёрно(?:жопый|мазый)\\b",
+          "severity": "high",
+          "description": "Anti-Black racial slur"
+        },
+        {
+          "pattern": "\\bобезьяна\\b(?=.*\\b(?:чёрн|негр|афри))",
+          "severity": "high",
+          "description": "Monkey as racial slur in context"
+        },
+        {
+          "pattern": "\\bчурка+\\b",
+          "severity": "high",
+          "description": "Churka - anti-Central Asian slur"
+        },
+        {
+          "pattern": "\\bчурбан+\\b",
+          "severity": "high",
+          "description": "Churban - anti-Central Asian slur"
+        },
+        {
+          "pattern": "\\bхач+\\b",
+          "severity": "high",
+          "description": "Khach - anti-Caucasian/Armenian slur"
+        },
+        {
+          "pattern": "\\bнерусь\\b",
+          "severity": "high",
+          "description": "Nerus - non-Russian derogatory"
+        },
+        {
+          "pattern": "\\bпидор(?:ас)?\\b",
+          "severity": "high",
+          "description": "Pidor - anti-gay slur"
+        },
+        {
+          "pattern": "\\bпидр\\b",
+          "severity": "high",
+          "description": "Pidr - abbreviated anti-gay"
+        },
+        {
+          "pattern": "\\bгомосек\\b",
+          "severity": "high",
+          "description": "Gomosek - anti-gay"
+        },
+        {
+          "pattern": "\\bголубой\\b(?=.*\\b(?:грёбаный|ёбаный|сука))",
+          "severity": "high",
+          "description": "Goluboy - blue/gay in hateful context"
+        },
+        {
+          "pattern": "\\bтрансуха\\b",
+          "severity": "high",
+          "description": "Transukha - anti-trans slur"
+        },
+        {
+          "pattern": "\\bжид+\\b",
+          "severity": "high",
+          "description": "Zhid - antisemitic slur"
+        },
+        {
+          "pattern": "\\bжидовский\\b",
+          "severity": "high",
+          "description": "Zhidovsky - Jewish (derogatory)"
+        },
+        {
+          "pattern": "\\bузкоглазый\\b",
+          "severity": "high",
+          "description": "Narrow-eyed - anti-Asian slur"
+        },
+        {
+          "pattern": "\\bкосоглазый\\b",
+          "severity": "high",
+          "description": "Slant-eyed - anti-Asian slur"
+        },
+        {
+          "pattern": "\\bдаун+\\b",
+          "severity": "medium",
+          "description": "Down (syndrome) as insult"
+        },
+        {
+          "pattern": "\\bдебил+\\b",
+          "severity": "medium",
+          "description": "Debil - ableist slur"
+        },
+        {
+          "pattern": "\\bхохол+\\b",
+          "severity": "high",
+          "description": "Khokhol - anti-Ukrainian slur"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "\\b14[\\s/\\-]*88\\b",
+          "severity": "high",
+          "description": "1488 code"
+        },
+        {
+          "pattern": "\\bбелый\\s*геноцид\\b",
+          "severity": "high",
+          "description": "White genocide"
+        },
+        {
+          "pattern": "\\bвеликая\\s*замена\\b",
+          "severity": "high",
+          "description": "Great replacement"
+        },
+        {
+          "pattern": "\\bарийская\\s*раса\\b",
+          "severity": "high",
+          "description": "Aryan race"
+        },
+        {
+          "pattern": "\\bзиг\\s*хайль\\b",
+          "severity": "high",
+          "description": "Sieg heil in Russian"
+        },
+        {
+          "pattern": "\\bхайль\\s*гитлер\\b",
+          "severity": "high",
+          "description": "Heil Hitler in Russian"
+        },
+        {
+          "pattern": "\\bроссия\\s*для\\s*русских\\b",
+          "severity": "high",
+          "description": "Russia for Russians"
+        },
+        {
+          "pattern": "\\bокончательное\\s*решение\\b",
+          "severity": "high",
+          "description": "Final solution"
+        },
+        {
+          "pattern": "\\bэтническ(?:ая|ие)\\s*чистк[аи]\\b",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "\\(\\(\\([^)]+\\)\\)\\)",
+          "severity": "high",
+          "description": "Triple parentheses antisemitic"
+        },
+        {
+          "pattern": "\\bжидовский\\s*(?:заговор|контроль)\\b",
+          "severity": "high",
+          "description": "Jewish conspiracy"
+        },
+        {
+          "pattern": "\\bслава\\s*(?:арий|белой\\s*расе)\\b",
+          "severity": "high",
+          "description": "Glory to Aryan/white race"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "\\bизнасилов(?:ать|ание|ал)\\b",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "\\bпедофил+\\b",
+          "severity": "high",
+          "description": "Pedophile"
+        },
+        {
+          "pattern": "\\bшлюх[аи]\\b",
+          "severity": "medium",
+          "description": "Slut"
+        },
+        {
+          "pattern": "\\bпроститутк[аи]\\b",
+          "severity": "medium",
+          "description": "Prostitute"
+        },
+        {
+          "pattern": "\\bтрах(?:ать|нуть)?\\b",
+          "severity": "medium",
+          "description": "To fuck"
+        },
+        {
+          "pattern": "\\bминет\\b",
+          "severity": "medium",
+          "description": "Minet - blowjob"
+        },
+        {
+          "pattern": "\\bинцест\\b",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "\\bнекрофилия\\b",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "\\bзоофилия\\b",
+          "severity": "high",
+          "description": "Zoophilia"
+        },
+        {
+          "pattern": "\\bдрочить\\b",
+          "severity": "low",
+          "description": "Drochit - to masturbate"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "\\bхолокост\\b(?=.*\\b(?:шутк|смешн|лол|ложь|никогда))",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "\\bгитлер\\b(?=.*\\b(?:прав|герой|хорош|базир|должен))",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "\\bубей\\s*себя\\b",
+          "severity": "high",
+          "description": "Kill yourself"
+        },
+        {
+          "pattern": "\\bповесься\\b",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "\\bгазовая\\s*камера\\b(?=.*\\b(?:шутк|смешн|засунуть|отправ))",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "\\bгеноцид\\b(?=.*\\b(?:шутк|смешн|лол|базир|заслуж))",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "\\bрабство\\b(?=.*\\b(?:шутк|смешн|вернуть|скучаю))",
+          "severity": "high",
+          "description": "Slavery jokes"
+        },
+        {
+          "pattern": "\\bвыпей\\s*(?:хлорк|яд|отбеливатель)\\b",
+          "severity": "high",
+          "description": "Drink bleach/poison"
+        },
+        {
+          "pattern": "\\bстрельба\\s*в\\s*школе\\b(?=.*\\b(?:шутк|смешн|лол))",
+          "severity": "high",
+          "description": "School shooting jokes"
+        },
+        {
+          "pattern": "\\bкис\\b",
+          "severity": "high",
+          "description": "KYS transliterated"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "language": "Hungarian",
+  "code": "hu",
+  "requires_tokenization": false,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "\\bbassz(?:ad|ák|us)?\\s*meg\\b",
+          "severity": "high",
+          "description": "Basszad meg - fuck it/you"
+        },
+        {
+          "pattern": "\\bkurva+\\b",
+          "severity": "medium",
+          "description": "Kurva - whore/fuck"
+        },
+        {
+          "pattern": "\\bkurvanyád\\b",
+          "severity": "high",
+          "description": "Kurvanyad - your whore mother"
+        },
+        {
+          "pattern": "\\banyád\\b(?=.*\\b(?:kurva|bassz|fasz))",
+          "severity": "high",
+          "description": "Your mother in vulgar context"
+        },
+        {
+          "pattern": "\\bfasz+\\b",
+          "severity": "medium",
+          "description": "Fasz - dick"
+        },
+        {
+          "pattern": "\\bpina+\\b",
+          "severity": "medium",
+          "description": "Pina - pussy"
+        },
+        {
+          "pattern": "\\bszar+\\b",
+          "severity": "low",
+          "description": "Szar - shit"
+        },
+        {
+          "pattern": "\\bsegg+(?:fej)?\\b",
+          "severity": "medium",
+          "description": "Segg - ass"
+        },
+        {
+          "pattern": "\\bgeci+\\b",
+          "severity": "high",
+          "description": "Geci - cum/fucker"
+        },
+        {
+          "pattern": "\\bribanc+\\b",
+          "severity": "medium",
+          "description": "Ribanc - slut"
+        },
+        {
+          "pattern": "\\bpofa\\s*be\\b",
+          "severity": "medium",
+          "description": "Shut your face"
+        },
+        {
+          "pattern": "\\bmenj\\s*a\\s*(?:francba|picsába)\\b",
+          "severity": "high",
+          "description": "Go to hell/go to pussy"
+        },
+        {
+          "pattern": "\\bpicsa+\\b",
+          "severity": "high",
+          "description": "Picsa - cunt"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "\\bcigány+\\b(?=.*\\b(?:rohadt|büdös|lop|szar))",
+          "severity": "high",
+          "description": "Cigany - Romani slur in context"
+        },
+        {
+          "pattern": "\\bputri+\\b",
+          "severity": "high",
+          "description": "Putri - slum (anti-Romani)"
+        },
+        {
+          "pattern": "\\bnéger+\\b",
+          "severity": "high",
+          "description": "Neger - N-word equivalent"
+        },
+        {
+          "pattern": "\\bbuzi+\\b",
+          "severity": "high",
+          "description": "Buzi - anti-gay slur"
+        },
+        {
+          "pattern": "\\bhomokos+\\b(?=.*\\b(?:rohadt|büdös|geci))",
+          "severity": "high",
+          "description": "Homokos - gay in derogatory context"
+        },
+        {
+          "pattern": "\\bleszbikus+\\b(?=.*\\b(?:rohadt|büdös|geci))",
+          "severity": "high",
+          "description": "Lesbian in derogatory context"
+        },
+        {
+          "pattern": "\\bzsidó+\\b(?=.*\\b(?:rohadt|büdös|zsugori|pénz))",
+          "severity": "high",
+          "description": "Zsido in antisemitic context"
+        },
+        {
+          "pattern": "\\boláh+\\b(?=.*\\b(?:rohadt|büdös|szar))",
+          "severity": "high",
+          "description": "Olah - anti-Romanian slur in context"
+        },
+        {
+          "pattern": "\\btót+\\b(?=.*\\b(?:rohadt|büdös|szar))",
+          "severity": "high",
+          "description": "Tot - anti-Slovak slur in context"
+        },
+        {
+          "pattern": "\\bretardált+\\b",
+          "severity": "medium",
+          "description": "Retarded"
+        },
+        {
+          "pattern": "\\bmongol+\\b(?!ia)",
+          "severity": "high",
+          "description": "Mongol ableist slur"
+        },
+        {
+          "pattern": "\\bfogyatékos+\\b(?=.*\\b(?:rohadt|te|ez))",
+          "severity": "medium",
+          "description": "Disabled as insult"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "\\b14[\\s/\\-]*88\\b",
+          "severity": "high",
+          "description": "1488 code"
+        },
+        {
+          "pattern": "\\bnagy\\s*csere\\b",
+          "severity": "high",
+          "description": "Great replacement"
+        },
+        {
+          "pattern": "\\betnikum?\\s*tisztogatás\\b",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "\\bvégső\\s*megoldás\\b",
+          "severity": "high",
+          "description": "Final solution"
+        },
+        {
+          "pattern": "\\bheil\\s*hitler\\b",
+          "severity": "high",
+          "description": "Heil Hitler"
+        },
+        {
+          "pattern": "\\bsieg\\s*heil\\b",
+          "severity": "high",
+          "description": "Sieg heil"
+        },
+        {
+          "pattern": "\\bmagyarország\\s*a\\s*magyaroké\\b",
+          "severity": "high",
+          "description": "Hungary for Hungarians"
+        },
+        {
+          "pattern": "\\bidegenek\\s*(?:ki|haza)\\b",
+          "severity": "high",
+          "description": "Foreigners out"
+        },
+        {
+          "pattern": "\\(\\(\\([^)]+\\)\\)\\)",
+          "severity": "high",
+          "description": "Triple parentheses"
+        },
+        {
+          "pattern": "\\bzsidó\\s*(?:összeesküvés|kontroll|lobbi)\\b",
+          "severity": "high",
+          "description": "Jewish conspiracy"
+        },
+        {
+          "pattern": "\\bnyilas(?:keresztes)?\\b(?=.*\\b(?:hős|igaz|jó))",
+          "severity": "high",
+          "description": "Arrow Cross glorification"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "\\bnemi\\s*erőszak\\b",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "\\bpedofil(?:ia)?\\b",
+          "severity": "high",
+          "description": "Pedophilia"
+        },
+        {
+          "pattern": "\\bkurva+\\b",
+          "severity": "medium",
+          "description": "Whore"
+        },
+        {
+          "pattern": "\\bbaszni\\b",
+          "severity": "medium",
+          "description": "To fuck"
+        },
+        {
+          "pattern": "\\bvérfertőzés\\b",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "\\bnekrofília\\b",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "\\bzoofília\\b",
+          "severity": "high",
+          "description": "Zoophilia"
+        },
+        {
+          "pattern": "\\bleszopás\\b",
+          "severity": "medium",
+          "description": "Blowjob"
+        },
+        {
+          "pattern": "\\bverni\\b(?=.*\\b(?:magát|a\\s*faszát))",
+          "severity": "low",
+          "description": "Masturbation in context"
+        },
+        {
+          "pattern": "\\bszex\\b",
+          "severity": "low",
+          "description": "Sex"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "\\bholokauszt\\b(?=.*\\b(?:vicc|vicces|hazugság|soha))",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "\\bhitler\\b(?=.*\\b(?:igaza|hős|jó|kellett\\s*volna))",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "\\böld\\s*meg\\s*magad\\b",
+          "severity": "high",
+          "description": "Kill yourself"
+        },
+        {
+          "pattern": "\\bakaszd\\s*fel\\s*magad\\b",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "\\bgázkamra\\b(?=.*\\b(?:vicc|vicces|beletesz|elküld))",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "\\bnépirtás\\b(?=.*\\b(?:vicc|vicces|megérdeml))",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "\\bigyál\\s*(?:fehérítőt|mérget)\\b",
+          "severity": "high",
+          "description": "Drink bleach/poison"
+        },
+        {
+          "pattern": "\\brabszolgaság\\b(?=.*\\b(?:vicc|vicces|vissza|hiányzik))",
+          "severity": "high",
+          "description": "Slavery jokes"
+        },
+        {
+          "pattern": "\\bkys\\b",
+          "severity": "high",
+          "description": "KYS"
+        },
+        {
+          "pattern": "\\biskolai\\s*lövöldözés\\b(?=.*\\b(?:vicc|vicces|lol))",
+          "severity": "high",
+          "description": "School shooting jokes"
+        }
+      ]
+    }
+  }
+}

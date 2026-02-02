@@ -1,0 +1,297 @@
+{
+  "language": "Swedish",
+  "code": "sv",
+  "requires_tokenization": false,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "\\bfan+\\b",
+          "severity": "low",
+          "description": "Fan - damn/devil"
+        },
+        {
+          "pattern": "\\bjävla+r?\\b",
+          "severity": "medium",
+          "description": "Jävla - damn/fucking"
+        },
+        {
+          "pattern": "\\bfitta+n?\\b",
+          "severity": "high",
+          "description": "Fitta - cunt"
+        },
+        {
+          "pattern": "\\bknulla+\\b",
+          "severity": "high",
+          "description": "Knulla - to fuck"
+        },
+        {
+          "pattern": "\\bskit+\\b",
+          "severity": "low",
+          "description": "Skit - shit"
+        },
+        {
+          "pattern": "\\bhora+n?\\b",
+          "severity": "medium",
+          "description": "Hora - whore"
+        },
+        {
+          "pattern": "\\bhorun+ge\\b",
+          "severity": "high",
+          "description": "Horunge - son of a whore"
+        },
+        {
+          "pattern": "\\bkuk+\\b",
+          "severity": "medium",
+          "description": "Kuk - dick"
+        },
+        {
+          "pattern": "\\bröv+(?:hål)?\\b",
+          "severity": "medium",
+          "description": "Röv - ass"
+        },
+        {
+          "pattern": "\\bidiot+\\b",
+          "severity": "low",
+          "description": "Idiot"
+        },
+        {
+          "pattern": "\\bj[äa]vel+\\b",
+          "severity": "medium",
+          "description": "Jävel - bastard/devil"
+        },
+        {
+          "pattern": "\\bdra\\s*åt\\s*helvete\\b",
+          "severity": "medium",
+          "description": "Go to hell"
+        },
+        {
+          "pattern": "\\bhåll\\s*käften\\b",
+          "severity": "medium",
+          "description": "Shut your mouth"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "\\bneger+\\b",
+          "severity": "high",
+          "description": "Neger - N-word equivalent"
+        },
+        {
+          "pattern": "\\bsvartskalle+\\b",
+          "severity": "high",
+          "description": "Svartskalle - anti-immigrant slur"
+        },
+        {
+          "pattern": "\\bblatte+\\b",
+          "severity": "high",
+          "description": "Blatte - anti-immigrant slur"
+        },
+        {
+          "pattern": "\\bbög+(?:jävel)?\\b",
+          "severity": "high",
+          "description": "Bög - anti-gay slur"
+        },
+        {
+          "pattern": "\\bflata+\\b",
+          "severity": "high",
+          "description": "Flata - anti-lesbian slur"
+        },
+        {
+          "pattern": "\\bzigenare+\\b(?=.*\\b(?:stjäl|smutsig|skit))",
+          "severity": "high",
+          "description": "Zigenare - Romani slur in context"
+        },
+        {
+          "pattern": "\\bjude+\\b(?=.*\\b(?:smutsig|jävla|skit|girig))",
+          "severity": "high",
+          "description": "Jude in antisemitic context"
+        },
+        {
+          "pattern": "\\bmongo+\\b",
+          "severity": "high",
+          "description": "Mongo - ableist slur"
+        },
+        {
+          "pattern": "\\bfunktionshindrad\\b(?=.*\\b(?:jävla|skit|idiot))",
+          "severity": "medium",
+          "description": "Disabled as insult"
+        },
+        {
+          "pattern": "\\bkines+\\b(?=.*\\b(?:jävla|skit|smutsig))",
+          "severity": "high",
+          "description": "Chinese in derogatory context"
+        },
+        {
+          "pattern": "\\bfinnjävel\\b",
+          "severity": "high",
+          "description": "Finnjävel - anti-Finnish slur"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "\\b14[\\s/\\-]*88\\b",
+          "severity": "high",
+          "description": "1488 code"
+        },
+        {
+          "pattern": "\\bstora\\s*utbytet\\b",
+          "severity": "high",
+          "description": "Great replacement"
+        },
+        {
+          "pattern": "\\bvit+\\s*(?:makt|stolthet|folkmord)\\b",
+          "severity": "high",
+          "description": "White power/pride/genocide"
+        },
+        {
+          "pattern": "\\bsverige\\s*åt\\s*svenskarna\\b",
+          "severity": "high",
+          "description": "Sweden for the Swedes"
+        },
+        {
+          "pattern": "\\bsieg\\s*heil\\b",
+          "severity": "high",
+          "description": "Sieg heil"
+        },
+        {
+          "pattern": "\\bheil\\s*hitler\\b",
+          "severity": "high",
+          "description": "Heil Hitler"
+        },
+        {
+          "pattern": "\\betnisk\\s*rensning\\b",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "\\bslutlösning\\b",
+          "severity": "high",
+          "description": "Final solution"
+        },
+        {
+          "pattern": "\\(\\(\\([^)]+\\)\\)\\)",
+          "severity": "high",
+          "description": "Triple parentheses"
+        },
+        {
+          "pattern": "\\binvandrar(?:invasion|kris)\\b",
+          "severity": "high",
+          "description": "Immigrant invasion/crisis"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "\\bvåldtäkt|våldta\\b",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "\\bpedofil+\\b",
+          "severity": "high",
+          "description": "Pedophile"
+        },
+        {
+          "pattern": "\\bhora+\\b",
+          "severity": "medium",
+          "description": "Whore"
+        },
+        {
+          "pattern": "\\bknulla+\\b",
+          "severity": "medium",
+          "description": "To fuck"
+        },
+        {
+          "pattern": "\\bincest\\b",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "\\bnekrofili\\b",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "\\bzoofili\\b",
+          "severity": "high",
+          "description": "Zoophilia"
+        },
+        {
+          "pattern": "\\bavsugning\\b",
+          "severity": "medium",
+          "description": "Blowjob"
+        },
+        {
+          "pattern": "\\brunka+\\b",
+          "severity": "low",
+          "description": "Runka - to masturbate"
+        },
+        {
+          "pattern": "\\bkuk\\s*bild\\b",
+          "severity": "medium",
+          "description": "Dick pic"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "\\bförintelsen\\b(?=.*\\b(?:skämt|rolig|lögn|aldrig))",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "\\bhitler\\b(?=.*\\b(?:rätt|hjälte|bra|borde))",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "\\bdöda\\s*dig\\s*själv\\b",
+          "severity": "high",
+          "description": "Kill yourself"
+        },
+        {
+          "pattern": "\\bhäng\\s*dig\\b",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "\\bgaskammare\\b(?=.*\\b(?:skämt|rolig|stoppa|skicka))",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "\\bfolkmord\\b(?=.*\\b(?:skämt|rolig|förtjäna|behöver))",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "\\bdrick\\s*(?:blekmedel|gift)\\b",
+          "severity": "high",
+          "description": "Drink bleach/poison"
+        },
+        {
+          "pattern": "\\bskoln?\\s*skjutning\\b(?=.*\\b(?:skämt|rolig|lol))",
+          "severity": "high",
+          "description": "School shooting jokes"
+        },
+        {
+          "pattern": "\\bslaveri\\b(?=.*\\b(?:skämt|rolig|tillbaka|saknar))",
+          "severity": "high",
+          "description": "Slavery jokes"
+        },
+        {
+          "pattern": "\\bkys\\b",
+          "severity": "high",
+          "description": "KYS"
+        }
+      ]
+    }
+  }
+}

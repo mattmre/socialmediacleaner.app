@@ -1,0 +1,392 @@
+{
+  "language": "German",
+  "code": "de",
+  "requires_tokenization": false,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "\\bschei[ßs]+e?\\b",
+          "severity": "medium",
+          "description": "Scheiße - shit"
+        },
+        {
+          "pattern": "\\bfick(?:en|er|e\\s*dich)?\\b",
+          "severity": "high",
+          "description": "Ficken - fuck"
+        },
+        {
+          "pattern": "\\barschloch\\b",
+          "severity": "medium",
+          "description": "Arschloch - asshole"
+        },
+        {
+          "pattern": "\\bhurensohn\\b",
+          "severity": "high",
+          "description": "Hurensohn - son of a whore"
+        },
+        {
+          "pattern": "\\bhure+n?\\b",
+          "severity": "medium",
+          "description": "Hure - whore"
+        },
+        {
+          "pattern": "\\bwichser+\\b",
+          "severity": "medium",
+          "description": "Wichser - wanker"
+        },
+        {
+          "pattern": "\\bfotze+n?\\b",
+          "severity": "high",
+          "description": "Fotze - cunt"
+        },
+        {
+          "pattern": "\\bdrecksau\\b",
+          "severity": "medium",
+          "description": "Drecksau - dirty pig"
+        },
+        {
+          "pattern": "\\bmiststück\\b",
+          "severity": "medium",
+          "description": "Miststuck - bitch"
+        },
+        {
+          "pattern": "\\bschlampe+n?\\b",
+          "severity": "medium",
+          "description": "Schlampe - slut"
+        },
+        {
+          "pattern": "\\bdepp(?:en)?\\b",
+          "severity": "low",
+          "description": "Depp - idiot"
+        },
+        {
+          "pattern": "\\bidiot(?:en)?\\b",
+          "severity": "low",
+          "description": "Idiot"
+        },
+        {
+          "pattern": "\\bvollidioten?\\b",
+          "severity": "medium",
+          "description": "Vollidiot - complete idiot"
+        },
+        {
+          "pattern": "\\bschwanz\\b(?=.*\\b(?:lutsch|blas|saug))",
+          "severity": "medium",
+          "description": "Schwanz - dick in sexual context"
+        },
+        {
+          "pattern": "\\bhalt\\s*(?:die|dein)\\s*(?:fresse|maul)\\b",
+          "severity": "medium",
+          "description": "Shut your mouth"
+        },
+        {
+          "pattern": "\\bverpiss\\s*dich\\b",
+          "severity": "medium",
+          "description": "Piss off"
+        },
+        {
+          "pattern": "\\bdummkopf\\b",
+          "severity": "low",
+          "description": "Dummkopf - stupid head"
+        },
+        {
+          "pattern": "\\bblödmann\\b",
+          "severity": "low",
+          "description": "Blödmann - stupid man"
+        },
+        {
+          "pattern": "\\barschtritt\\b",
+          "severity": "low",
+          "description": "Arschtritt - kick in the ass"
+        },
+        {
+          "pattern": "\\bsackgesicht\\b",
+          "severity": "medium",
+          "description": "Sackgesicht - ballsack face"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "\\bneger+\\b",
+          "severity": "high",
+          "description": "Neger - N-word equivalent"
+        },
+        {
+          "pattern": "\\bbimbo+s?\\b",
+          "severity": "high",
+          "description": "Bimbo - anti-Black slur (German)"
+        },
+        {
+          "pattern": "\\bkanake?n?\\b",
+          "severity": "high",
+          "description": "Kanake - anti-Turkish/foreigner slur"
+        },
+        {
+          "pattern": "\\bkümmelt[uü]rke?n?\\b",
+          "severity": "high",
+          "description": "Kummeltürke - anti-Turkish slur"
+        },
+        {
+          "pattern": "\\bkameltreiber+\\b",
+          "severity": "high",
+          "description": "Kameltreiber - anti-Arab slur"
+        },
+        {
+          "pattern": "\\bschlitzauge?n?\\b",
+          "severity": "high",
+          "description": "Schlitzauge - anti-Asian slur"
+        },
+        {
+          "pattern": "\\bschwuchtel+n?\\b",
+          "severity": "high",
+          "description": "Schwuchtel - anti-gay slur"
+        },
+        {
+          "pattern": "\\btunte+n?\\b",
+          "severity": "high",
+          "description": "Tunte - anti-gay slur"
+        },
+        {
+          "pattern": "\\bwarmer\\s*bruder\\b",
+          "severity": "high",
+          "description": "Warmer Bruder - anti-gay slur"
+        },
+        {
+          "pattern": "\\blesbe+n?\\b(?=.*\\b(?:schei|dreck|ekel|häss))",
+          "severity": "high",
+          "description": "Lesbe in derogatory context"
+        },
+        {
+          "pattern": "\\bzigeuner+\\b",
+          "severity": "high",
+          "description": "Zigeuner - anti-Romani slur"
+        },
+        {
+          "pattern": "\\bjude?n?\\b(?=.*\\b(?:dreck|schei|vergasen|ofen|raus))",
+          "severity": "high",
+          "description": "Jude in hateful/violent context"
+        },
+        {
+          "pattern": "\\bspasti+s?\\b",
+          "severity": "medium",
+          "description": "Spasti - ableist slur"
+        },
+        {
+          "pattern": "\\bbehindert(?:er)?\\b(?=.*\\b(?:du|so|voll|total))",
+          "severity": "medium",
+          "description": "Behindert - disabled as insult"
+        },
+        {
+          "pattern": "\\bmongo(?:le)?n?\\b(?!lei)",
+          "severity": "high",
+          "description": "Mongo - ableist slur"
+        },
+        {
+          "pattern": "\\bpolacke?n?\\b",
+          "severity": "high",
+          "description": "Polacke - anti-Polish slur"
+        },
+        {
+          "pattern": "\\bitaker+\\b",
+          "severity": "high",
+          "description": "Itaker - anti-Italian slur"
+        },
+        {
+          "pattern": "\\bspaghettifresser+\\b",
+          "severity": "high",
+          "description": "Spaghettifresser - anti-Italian slur"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "\\b14[\\s/\\-]*88\\b",
+          "severity": "high",
+          "description": "1488 white supremacist code"
+        },
+        {
+          "pattern": "\\bgro[ßs]er\\s*austausch\\b",
+          "severity": "high",
+          "description": "Großer Austausch - great replacement"
+        },
+        {
+          "pattern": "\\bvolkstod\\b",
+          "severity": "high",
+          "description": "Volkstod - death of the people"
+        },
+        {
+          "pattern": "\\bumvolkung\\b",
+          "severity": "high",
+          "description": "Umvolkung - ethnic replacement"
+        },
+        {
+          "pattern": "\\bsieg\\s*heil\\b",
+          "severity": "high",
+          "description": "Sieg heil Nazi salute"
+        },
+        {
+          "pattern": "\\bheil\\s*hitler\\b",
+          "severity": "high",
+          "description": "Heil Hitler"
+        },
+        {
+          "pattern": "\\bdeutschland\\s*(?:den\\s*deutschen|erwache)\\b",
+          "severity": "high",
+          "description": "Germany for Germans / Germany awake"
+        },
+        {
+          "pattern": "\\bausländer\\s*raus\\b",
+          "severity": "high",
+          "description": "Foreigners out"
+        },
+        {
+          "pattern": "\\blügenpresse\\b",
+          "severity": "medium",
+          "description": "Lügenpresse - lying press (Nazi-era term)"
+        },
+        {
+          "pattern": "\\b(?:weißer|arischer)\\s*(?:genozid|völkermord)\\b",
+          "severity": "high",
+          "description": "White/Aryan genocide"
+        },
+        {
+          "pattern": "\\(\\(\\([^)]+\\)\\)\\)",
+          "severity": "high",
+          "description": "Triple parentheses antisemitic"
+        },
+        {
+          "pattern": "\\bendlösung\\b",
+          "severity": "high",
+          "description": "Endlösung - final solution"
+        },
+        {
+          "pattern": "\\bethnische\\s*säuberung\\b",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "\\bblut\\s*und\\s*(?:boden|ehre)\\b",
+          "severity": "high",
+          "description": "Blood and soil/honor Nazi slogans"
+        },
+        {
+          "pattern": "\\bfremdarbeiter\\b(?=.*\\b(?:raus|weg|abschieb))",
+          "severity": "high",
+          "description": "Foreign worker in xenophobic context"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "\\bvergewaltigen?\\b",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "\\bpädophil(?:er?|ie)?\\b",
+          "severity": "high",
+          "description": "Pedophile"
+        },
+        {
+          "pattern": "\\bnutte+n?\\b",
+          "severity": "medium",
+          "description": "Nutte - whore"
+        },
+        {
+          "pattern": "\\bschlampe+n?\\b",
+          "severity": "medium",
+          "description": "Schlampe - slut"
+        },
+        {
+          "pattern": "\\bficken\\b",
+          "severity": "medium",
+          "description": "Ficken - to fuck"
+        },
+        {
+          "pattern": "\\btitten\\b",
+          "severity": "low",
+          "description": "Titten - tits"
+        },
+        {
+          "pattern": "\\bschwanz\\s*lutschen\\b",
+          "severity": "medium",
+          "description": "Suck dick"
+        },
+        {
+          "pattern": "\\binzest\\b",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "\\bnekrophilie\\b",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "\\bzoophilie\\b",
+          "severity": "high",
+          "description": "Zoophilia"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "\\bholocaust\\b(?=.*\\b(?:witz|lustig|lol|nie|lüge))",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "\\bhitler\\b(?=.*\\b(?:recht|held|richtig|basiert|hätte))",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "\\bbring\\s*dich\\s*um\\b",
+          "severity": "high",
+          "description": "Kill yourself"
+        },
+        {
+          "pattern": "\\bhäng\\s*dich\\s*auf\\b",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "\\bgaskammer+n?\\b(?=.*\\b(?:witz|lustig|gehör|steck))",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "\\bvergasen\\b",
+          "severity": "high",
+          "description": "To gas (Holocaust reference)"
+        },
+        {
+          "pattern": "\\bgenozid\\b(?=.*\\b(?:witz|lustig|basiert|verdien))",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "\\bamoklauf\\b(?=.*\\b(?:witz|lustig|lol|basiert|highscore))",
+          "severity": "high",
+          "description": "Shooting spree jokes"
+        },
+        {
+          "pattern": "\\btrink\\s*(?:bleiche|gift)\\b",
+          "severity": "high",
+          "description": "Drink bleach/poison"
+        },
+        {
+          "pattern": "\\bsklaverei\\b(?=.*\\b(?:witz|lustig|zurück|vermiss))",
+          "severity": "high",
+          "description": "Slavery jokes"
+        }
+      ]
+    }
+  }
+}

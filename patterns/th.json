@@ -1,0 +1,287 @@
+{
+  "language": "Thai",
+  "code": "th",
+  "requires_tokenization": true,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "เหี้ย",
+          "severity": "medium",
+          "description": "Hia - monitor lizard (strong insult)"
+        },
+        {
+          "pattern": "สัตว์",
+          "severity": "medium",
+          "description": "Sat - animal (insult)"
+        },
+        {
+          "pattern": "ควย|ควาย",
+          "severity": "medium",
+          "description": "Kuay - dick / Kwai - buffalo (insult)"
+        },
+        {
+          "pattern": "หี",
+          "severity": "medium",
+          "description": "Hee - pussy"
+        },
+        {
+          "pattern": "เย็ด",
+          "severity": "high",
+          "description": "Yet - to fuck"
+        },
+        {
+          "pattern": "แม่ง",
+          "severity": "medium",
+          "description": "Maeng - damn/fucker"
+        },
+        {
+          "pattern": "ไอ้(?:สัตว์|เหี้ย|ห่า|บ้า)",
+          "severity": "high",
+          "description": "Ai + insult - you (derogatory) + insult"
+        },
+        {
+          "pattern": "อี(?:สัตว์|เหี้ย|ห่า|ดอก)",
+          "severity": "high",
+          "description": "Ee + insult - you (derogatory f) + insult"
+        },
+        {
+          "pattern": "กู",
+          "severity": "low",
+          "description": "Goo - I (rude)"
+        },
+        {
+          "pattern": "มึง",
+          "severity": "low",
+          "description": "Mueng - you (rude)"
+        },
+        {
+          "pattern": "สันดาน",
+          "severity": "medium",
+          "description": "Sandaan - bad nature"
+        },
+        {
+          "pattern": "ชาติชั่ว",
+          "severity": "medium",
+          "description": "Chat chua - evil birth"
+        },
+        {
+          "pattern": "อีดอก",
+          "severity": "high",
+          "description": "Ee dok - whore"
+        },
+        {
+          "pattern": "กระหรี่",
+          "severity": "medium",
+          "description": "Gra-ree - whore"
+        },
+        {
+          "pattern": "หน้าหี",
+          "severity": "high",
+          "description": "Na hee - pussy face"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "ไอ้มืด",
+          "severity": "high",
+          "description": "Ai muet - dark one (anti-Black)"
+        },
+        {
+          "pattern": "นิโกร",
+          "severity": "high",
+          "description": "N-word transliteration"
+        },
+        {
+          "pattern": "ไอ้จีน(?=.*(?:กลับ|ไป|ออก|ตาย))",
+          "severity": "high",
+          "description": "Anti-Chinese in hateful context"
+        },
+        {
+          "pattern": "เขมร(?=.*(?:ตาย|กลับ|ไป|สกปรก))",
+          "severity": "high",
+          "description": "Khmer in derogatory context"
+        },
+        {
+          "pattern": "พม่า(?=.*(?:ตาย|กลับ|ไป|สกปรก))",
+          "severity": "high",
+          "description": "Burmese in derogatory context"
+        },
+        {
+          "pattern": "ตุ๊ด",
+          "severity": "high",
+          "description": "Tut - anti-gay/trans slur"
+        },
+        {
+          "pattern": "กะเทย(?=.*(?:โรค|บ้า|น่าอ้วก|สกปรก))",
+          "severity": "high",
+          "description": "Kathoey in derogatory context"
+        },
+        {
+          "pattern": "เกย์(?=.*(?:โรค|บ้า|น่าอ้วก|ตาย))",
+          "severity": "high",
+          "description": "Gay in hateful context"
+        },
+        {
+          "pattern": "ปัญญาอ่อน",
+          "severity": "medium",
+          "description": "Panya on - mentally retarded"
+        },
+        {
+          "pattern": "พิการ(?=.*(?:ไอ้|อี|สัตว์))",
+          "severity": "medium",
+          "description": "Disabled as insult"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "14[\\s/\\-]*88",
+          "severity": "high",
+          "description": "1488 code"
+        },
+        {
+          "pattern": "ฆ่าล้างเผ่าพันธุ์",
+          "severity": "high",
+          "description": "Genocide"
+        },
+        {
+          "pattern": "ชำระล้างชาติพันธุ์",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "ไฮล์\\s*ฮิตเลอร์",
+          "severity": "high",
+          "description": "Heil Hitler"
+        },
+        {
+          "pattern": "เชื้อชาติบริสุทธิ์",
+          "severity": "high",
+          "description": "Pure race"
+        },
+        {
+          "pattern": "ไล่.*(?:มุสลิม|จีน|พม่า|เขมร)",
+          "severity": "high",
+          "description": "Expel Muslims/Chinese/Burmese/Khmer"
+        },
+        {
+          "pattern": "ฆ่า.*(?:มุสลิม|จีน|เกย์)",
+          "severity": "high",
+          "description": "Kill Muslims/Chinese/gays"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "ข่มขืน",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "ใคร่เด็ก|ล่วงละเมิดเด็ก",
+          "severity": "high",
+          "description": "Pedophilia/child abuse"
+        },
+        {
+          "pattern": "กะหรี่|โสเภณี",
+          "severity": "medium",
+          "description": "Whore/prostitute"
+        },
+        {
+          "pattern": "เย็ด",
+          "severity": "medium",
+          "description": "To fuck"
+        },
+        {
+          "pattern": "ร่วมเพศกับสัตว์",
+          "severity": "high",
+          "description": "Bestiality"
+        },
+        {
+          "pattern": "ร่วมเพศกับศพ",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "ร่วมเพศในครอบครัว",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "ชักว่าว",
+          "severity": "low",
+          "description": "Masturbate"
+        },
+        {
+          "pattern": "อมนกเขา",
+          "severity": "medium",
+          "description": "Blowjob slang"
+        },
+        {
+          "pattern": "หำ",
+          "severity": "medium",
+          "description": "Ham - balls/dick"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "ฮอโลคอสต์.*(?:ตลก|ขำ|โกหก|ไม่จริง)",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "ฮิตเลอร์.*(?:ถูก|วีรบุรุษ|เก่ง|ควร)",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "ฆ่าตัวตาย(?:ซะ|ไป|เลย)",
+          "severity": "high",
+          "description": "Kill yourself"
+        },
+        {
+          "pattern": "แขวนคอตัวเอง",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "ห้องรมแก๊ส.*(?:ตลก|ขำ|ส่ง|ใส่)",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "ฆ่าล้างเผ่า.*(?:ตลก|ขำ|สมควร)",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "ดื่ม(?:น้ำยาฟอกขาว|ยาพิษ)",
+          "severity": "high",
+          "description": "Drink bleach/poison"
+        },
+        {
+          "pattern": "ทาส.*(?:ตลก|ขำ|กลับมา|คิดถึง)",
+          "severity": "high",
+          "description": "Slavery jokes"
+        },
+        {
+          "pattern": "กราดยิง.*(?:ตลก|ขำ|555)",
+          "severity": "high",
+          "description": "Mass shooting jokes"
+        },
+        {
+          "pattern": "kys",
+          "severity": "high",
+          "description": "KYS"
+        }
+      ]
+    }
+  }
+}

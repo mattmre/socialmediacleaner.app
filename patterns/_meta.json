@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2025-02-02",
+  "supported_languages": [
+    "en", "es", "fr", "de", "pt", "it", "nl", "ru", "zh", "ja",
+    "ko", "ar", "hi", "tr", "pl", "sv", "no", "da", "fi", "id",
+    "th", "vi", "el", "cs", "ro", "hu"
+  ],
+  "categories": ["profanity", "slurs", "dog_whistles", "sexual", "dark_humor"],
+  "severity_levels": ["high", "medium", "low"]
+}

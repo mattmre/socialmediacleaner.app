@@ -1,0 +1,352 @@
+{
+  "language": "Japanese",
+  "code": "ja",
+  "requires_tokenization": true,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "くそ|クソ|糞",
+          "severity": "medium",
+          "description": "Kuso - shit/damn"
+        },
+        {
+          "pattern": "ふざけるな|ふざけんな",
+          "severity": "medium",
+          "description": "Fuzakeruna - don't mess around/fuck off"
+        },
+        {
+          "pattern": "死ね",
+          "severity": "high",
+          "description": "Shine - die"
+        },
+        {
+          "pattern": "ばか|バカ|馬鹿",
+          "severity": "low",
+          "description": "Baka - idiot"
+        },
+        {
+          "pattern": "あほ|アホ|阿呆",
+          "severity": "low",
+          "description": "Aho - fool"
+        },
+        {
+          "pattern": "きもい|キモい|キモイ",
+          "severity": "low",
+          "description": "Kimoi - gross/disgusting"
+        },
+        {
+          "pattern": "うざい|ウザい|ウザイ",
+          "severity": "low",
+          "description": "Uzai - annoying"
+        },
+        {
+          "pattern": "くたばれ",
+          "severity": "high",
+          "description": "Kutabare - drop dead"
+        },
+        {
+          "pattern": "ちくしょう|畜生",
+          "severity": "medium",
+          "description": "Chikushou - damn it/beast"
+        },
+        {
+          "pattern": "このやろう|この野郎",
+          "severity": "medium",
+          "description": "Kono yarou - you bastard"
+        },
+        {
+          "pattern": "てめえ|てめぇ",
+          "severity": "medium",
+          "description": "Temee - you (very rude)"
+        },
+        {
+          "pattern": "ゴミ(?=.*(?:人間|やろう|め))",
+          "severity": "medium",
+          "description": "Gomi - trash (as insult)"
+        },
+        {
+          "pattern": "消えろ",
+          "severity": "medium",
+          "description": "Kiero - disappear/get lost"
+        },
+        {
+          "pattern": "クズ",
+          "severity": "medium",
+          "description": "Kuzu - scum"
+        },
+        {
+          "pattern": "マンコ",
+          "severity": "high",
+          "description": "Manko - cunt"
+        },
+        {
+          "pattern": "チンコ|ちんこ",
+          "severity": "medium",
+          "description": "Chinko - dick"
+        },
+        {
+          "pattern": "ケツ(?=.*(?:穴|の))",
+          "severity": "low",
+          "description": "Ketsu - ass"
+        },
+        {
+          "pattern": "おまえのかあちゃん|お前の母ちゃん",
+          "severity": "medium",
+          "description": "Your mother insult"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "ニガー",
+          "severity": "high",
+          "description": "N-word katakana"
+        },
+        {
+          "pattern": "黒んぼ|クロンボ",
+          "severity": "high",
+          "description": "Kuronbo - anti-Black slur"
+        },
+        {
+          "pattern": "チョン(?=.*(?:死|帰|くそ|うざ))",
+          "severity": "high",
+          "description": "Chon - anti-Korean slur in context"
+        },
+        {
+          "pattern": "在日(?=.*(?:帰れ|出て|くそ|死ね|ゴキブリ))",
+          "severity": "high",
+          "description": "Zainichi in hateful context"
+        },
+        {
+          "pattern": "朝鮮人(?=.*(?:死ね|帰れ|くそ|殺))",
+          "severity": "high",
+          "description": "Chosenjin in hateful context"
+        },
+        {
+          "pattern": "支那人|シナ人",
+          "severity": "high",
+          "description": "Shinajin - anti-Chinese slur"
+        },
+        {
+          "pattern": "チャンコロ",
+          "severity": "high",
+          "description": "Chankoro - anti-Chinese slur"
+        },
+        {
+          "pattern": "ホモ(?=.*(?:きもい|死ね|キモ|気持ち悪))",
+          "severity": "high",
+          "description": "Homo in hateful context"
+        },
+        {
+          "pattern": "オカマ(?=.*(?:きもい|キモ|気持ち悪))",
+          "severity": "high",
+          "description": "Okama - anti-gay/trans in context"
+        },
+        {
+          "pattern": "レズ(?=.*(?:きもい|キモ|気持ち悪|死ね))",
+          "severity": "high",
+          "description": "Rezu - lesbian in derogatory context"
+        },
+        {
+          "pattern": "ニューハーフ(?=.*(?:きもい|キモ|気持ち悪))",
+          "severity": "medium",
+          "description": "New half - trans in derogatory context"
+        },
+        {
+          "pattern": "部落(?=.*(?:差別|汚い|穢))",
+          "severity": "high",
+          "description": "Buraku discrimination reference"
+        },
+        {
+          "pattern": "エタ|穢多",
+          "severity": "high",
+          "description": "Eta - Burakumin slur"
+        },
+        {
+          "pattern": "池沼|ガイジ",
+          "severity": "high",
+          "description": "Ableist slurs"
+        },
+        {
+          "pattern": "ガイジ",
+          "severity": "high",
+          "description": "Gaiji - disabled person slur"
+        },
+        {
+          "pattern": "知障",
+          "severity": "high",
+          "description": "Chishou - mentally disabled slur"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "14[\\s/\\-]*88",
+          "severity": "high",
+          "description": "1488 code"
+        },
+        {
+          "pattern": "白人至上主義",
+          "severity": "high",
+          "description": "White supremacism"
+        },
+        {
+          "pattern": "民族浄化",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "最終解決",
+          "severity": "high",
+          "description": "Final solution"
+        },
+        {
+          "pattern": "ユダヤの陰謀",
+          "severity": "high",
+          "description": "Jewish conspiracy"
+        },
+        {
+          "pattern": "大量置換",
+          "severity": "high",
+          "description": "Great replacement"
+        },
+        {
+          "pattern": "朝鮮人.*帰れ",
+          "severity": "high",
+          "description": "Koreans go home"
+        },
+        {
+          "pattern": "在日特権",
+          "severity": "medium",
+          "description": "Zainichi privilege - far-right talking point"
+        },
+        {
+          "pattern": "ネトウヨ",
+          "severity": "low",
+          "description": "Netto uyoku - internet far-right"
+        },
+        {
+          "pattern": "ハイルヒトラー",
+          "severity": "high",
+          "description": "Heil Hitler in katakana"
+        },
+        {
+          "pattern": "ジークハイル",
+          "severity": "high",
+          "description": "Sieg heil in katakana"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "レイプ|強姦",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "小児性愛|ペドフィリア|ロリコン",
+          "severity": "high",
+          "description": "Pedophilia/lolicon"
+        },
+        {
+          "pattern": "売春婦|淫売",
+          "severity": "medium",
+          "description": "Prostitute/whore"
+        },
+        {
+          "pattern": "ビッチ|淫乱",
+          "severity": "medium",
+          "description": "Bitch/promiscuous"
+        },
+        {
+          "pattern": "セックス",
+          "severity": "low",
+          "description": "Sex"
+        },
+        {
+          "pattern": "フェラ(?:チオ)?",
+          "severity": "medium",
+          "description": "Fellatio"
+        },
+        {
+          "pattern": "近親相姦",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "屍姦",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "獣姦",
+          "severity": "high",
+          "description": "Bestiality"
+        },
+        {
+          "pattern": "オナニー",
+          "severity": "low",
+          "description": "Masturbation"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "ホロコースト.*(?:冗談|笑|嘘|なかった)",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "ヒトラー.*(?:正し|英雄|偉大|すべき)",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "自殺しろ",
+          "severity": "high",
+          "description": "Kill yourself (commit suicide)"
+        },
+        {
+          "pattern": "首吊れ|首を吊れ",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "ガス室.*(?:冗談|笑|入れ|送)",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "虐殺.*(?:冗談|笑|面白)",
+          "severity": "high",
+          "description": "Massacre jokes"
+        },
+        {
+          "pattern": "南京.*(?:冗談|嘘|なかった|捏造)",
+          "severity": "high",
+          "description": "Nanjing denial"
+        },
+        {
+          "pattern": "漂白剤.*飲め",
+          "severity": "high",
+          "description": "Drink bleach"
+        },
+        {
+          "pattern": "銃乱射.*(?:冗談|笑|面白)",
+          "severity": "high",
+          "description": "Mass shooting jokes"
+        },
+        {
+          "pattern": "死んだ方がいい",
+          "severity": "high",
+          "description": "Better off dead"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "language": "Czech",
+  "code": "cs",
+  "requires_tokenization": false,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "\\bkurva+\\b",
+          "severity": "medium",
+          "description": "Kurva - fuck/whore"
+        },
+        {
+          "pattern": "\\bprdel+\\b",
+          "severity": "low",
+          "description": "Prdel - ass"
+        },
+        {
+          "pattern": "\\bhovno+\\b",
+          "severity": "low",
+          "description": "Hovno - shit"
+        },
+        {
+          "pattern": "\\bčůrák+\\b",
+          "severity": "medium",
+          "description": "Curak - dick"
+        },
+        {
+          "pattern": "\\bpíča+\\b",
+          "severity": "high",
+          "description": "Pica - cunt"
+        },
+        {
+          "pattern": "\\bzkurvysyn+\\b",
+          "severity": "high",
+          "description": "Zkurvysyn - son of a whore"
+        },
+        {
+          "pattern": "\\bvole+\\b",
+          "severity": "low",
+          "description": "Vole - dude (rude)"
+        },
+        {
+          "pattern": "\\bjebat\\b",
+          "severity": "high",
+          "description": "Jebat - to fuck"
+        },
+        {
+          "pattern": "\\bdo\\s*prdele\\b",
+          "severity": "medium",
+          "description": "Do prdele - into the ass/damn"
+        },
+        {
+          "pattern": "\\bdrž\\s*hubu\\b",
+          "severity": "medium",
+          "description": "Shut your mouth"
+        },
+        {
+          "pattern": "\\bzmrd+\\b",
+          "severity": "high",
+          "description": "Zmrd - fucker"
+        },
+        {
+          "pattern": "\\bdebil+\\b",
+          "severity": "medium",
+          "description": "Debil - moron"
+        },
+        {
+          "pattern": "\\bblbec|blbá\\b",
+          "severity": "low",
+          "description": "Blbec - fool"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "\\bčernoch+\\b(?=.*\\b(?:kurva|hovno|sráč))",
+          "severity": "high",
+          "description": "Cernoch in hateful context"
+        },
+        {
+          "pattern": "\\bnigger+\\b",
+          "severity": "high",
+          "description": "N-word"
+        },
+        {
+          "pattern": "\\bcikán+\\b(?=.*\\b(?:kurva|krad|špinav|hovno))",
+          "severity": "high",
+          "description": "Cikan - Romani slur in context"
+        },
+        {
+          "pattern": "\\bbuzerant+\\b",
+          "severity": "high",
+          "description": "Buzerant - anti-gay slur"
+        },
+        {
+          "pattern": "\\bteplouš+\\b",
+          "severity": "high",
+          "description": "Teplous - anti-gay slur"
+        },
+        {
+          "pattern": "\\bžid+\\b(?=.*\\b(?:špinav|kurva|smrad|peníz))",
+          "severity": "high",
+          "description": "Žid in antisemitic context"
+        },
+        {
+          "pattern": "\\bmongol+\\b(?!sk)",
+          "severity": "high",
+          "description": "Mongol - ableist slur"
+        },
+        {
+          "pattern": "\\bretard\\b",
+          "severity": "high",
+          "description": "Retard"
+        },
+        {
+          "pattern": "\\bpolák+\\b(?=.*\\b(?:kurva|hovno|blbec))",
+          "severity": "high",
+          "description": "Polak in derogatory context"
+        },
+        {
+          "pattern": "\\bvietnamec+\\b(?=.*\\b(?:kurva|špinav|sráč))",
+          "severity": "high",
+          "description": "Vietnamese in derogatory context"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "\\b14[\\s/\\-]*88\\b",
+          "severity": "high",
+          "description": "1488 code"
+        },
+        {
+          "pattern": "\\bvelká\\s*výměna\\b",
+          "severity": "high",
+          "description": "Great replacement"
+        },
+        {
+          "pattern": "\\betnická\\s*čistka\\b",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "\\bkonečné\\s*řešení\\b",
+          "severity": "high",
+          "description": "Final solution"
+        },
+        {
+          "pattern": "\\bheil\\s*hitler\\b",
+          "severity": "high",
+          "description": "Heil Hitler"
+        },
+        {
+          "pattern": "\\bsieg\\s*heil\\b",
+          "severity": "high",
+          "description": "Sieg heil"
+        },
+        {
+          "pattern": "\\bčesko\\s*čechům\\b",
+          "severity": "high",
+          "description": "Czechia for Czechs"
+        },
+        {
+          "pattern": "\\bcizinci\\s*(?:ven|pryč)\\b",
+          "severity": "high",
+          "description": "Foreigners out"
+        },
+        {
+          "pattern": "\\(\\(\\([^)]+\\)\\)\\)",
+          "severity": "high",
+          "description": "Triple parentheses"
+        },
+        {
+          "pattern": "\\bbílá\\s*(?:moc|hrdost|genocida)\\b",
+          "severity": "high",
+          "description": "White power/pride/genocide"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "\\bznásilnění\\b",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "\\bpedofil(?:ie)?\\b",
+          "severity": "high",
+          "description": "Pedophilia"
+        },
+        {
+          "pattern": "\\bděvka\\b",
+          "severity": "medium",
+          "description": "Whore"
+        },
+        {
+          "pattern": "\\bšukat\\b",
+          "severity": "medium",
+          "description": "To fuck"
+        },
+        {
+          "pattern": "\\bincest\\b",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "\\bnekrofilie\\b",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "\\bzoofilie\\b",
+          "severity": "high",
+          "description": "Zoophilia"
+        },
+        {
+          "pattern": "\\bvyhonit\\b",
+          "severity": "low",
+          "description": "To jerk off"
+        },
+        {
+          "pattern": "\\bkouření\\b(?=.*\\b(?:ptáka|péra))",
+          "severity": "medium",
+          "description": "Blowjob in context"
+        },
+        {
+          "pattern": "\\bkundy\\b",
+          "severity": "medium",
+          "description": "Cunt"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "\\bholokaust\\b(?=.*\\b(?:vtip|vtipn|lež|nikdy))",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "\\bhitler\\b(?=.*\\b(?:pravd|hrdina|dobr|měl))",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "\\bzabij\\s*se\\b",
+          "severity": "high",
+          "description": "Kill yourself"
+        },
+        {
+          "pattern": "\\boběs\\s*se\\b",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "\\bplynová\\s*komora\\b(?=.*\\b(?:vtip|vtipn|dej|pošli))",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "\\bgenocida\\b(?=.*\\b(?:vtip|vtipn|zaslouž))",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "\\bvypij\\s*(?:bělidlo|jed)\\b",
+          "severity": "high",
+          "description": "Drink bleach/poison"
+        },
+        {
+          "pattern": "\\botrokářství\\b(?=.*\\b(?:vtip|vtipn|zpět|chybí))",
+          "severity": "high",
+          "description": "Slavery jokes"
+        },
+        {
+          "pattern": "\\bkys\\b",
+          "severity": "high",
+          "description": "KYS"
+        },
+        {
+          "pattern": "\\bstřelba\\s*ve\\s*škole\\b(?=.*\\b(?:vtip|vtipn|lol))",
+          "severity": "high",
+          "description": "School shooting jokes"
+        }
+      ]
+    }
+  }
+}

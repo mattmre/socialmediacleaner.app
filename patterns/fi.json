@@ -1,0 +1,292 @@
+{
+  "language": "Finnish",
+  "code": "fi",
+  "requires_tokenization": false,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "\\bvittu+\\b",
+          "severity": "high",
+          "description": "Vittu - cunt/fuck"
+        },
+        {
+          "pattern": "\\bperkele+\\b",
+          "severity": "medium",
+          "description": "Perkele - devil/damn"
+        },
+        {
+          "pattern": "\\bsaatana+\\b",
+          "severity": "medium",
+          "description": "Saatana - Satan/damn"
+        },
+        {
+          "pattern": "\\bhelvetti+\\b",
+          "severity": "medium",
+          "description": "Helvetti - hell"
+        },
+        {
+          "pattern": "\\bpaska+\\b",
+          "severity": "low",
+          "description": "Paska - shit"
+        },
+        {
+          "pattern": "\\bkyrpä+\\b",
+          "severity": "medium",
+          "description": "Kyrpä - dick"
+        },
+        {
+          "pattern": "\\bperse+\\b",
+          "severity": "low",
+          "description": "Perse - ass"
+        },
+        {
+          "pattern": "\\bhuora+\\b",
+          "severity": "medium",
+          "description": "Huora - whore"
+        },
+        {
+          "pattern": "\\bäpärä+\\b",
+          "severity": "medium",
+          "description": "Äpärä - bastard"
+        },
+        {
+          "pattern": "\\bturpa\\s*kiinni\\b",
+          "severity": "medium",
+          "description": "Shut your mouth"
+        },
+        {
+          "pattern": "\\bpainu\\s*(?:helvettiin|vittuun)\\b",
+          "severity": "high",
+          "description": "Go to hell/fuck off"
+        },
+        {
+          "pattern": "\\bjuntti+\\b",
+          "severity": "low",
+          "description": "Juntti - redneck/hick"
+        },
+        {
+          "pattern": "\\bpaskiainen\\b",
+          "severity": "medium",
+          "description": "Paskiainen - bastard"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "\\bneekeri+\\b",
+          "severity": "high",
+          "description": "Neekeri - N-word equivalent"
+        },
+        {
+          "pattern": "\\bryssä+\\b",
+          "severity": "high",
+          "description": "Ryssä - anti-Russian slur"
+        },
+        {
+          "pattern": "\\bhomo+\\b(?=.*\\b(?:vittu|saatana|perkele))",
+          "severity": "high",
+          "description": "Homo in hateful context"
+        },
+        {
+          "pattern": "\\bhintti+\\b",
+          "severity": "high",
+          "description": "Hintti - anti-gay slur"
+        },
+        {
+          "pattern": "\\bmustalain(?:en)?\\b(?=.*\\b(?:varast|likainen|paska))",
+          "severity": "high",
+          "description": "Mustalainen - Romani slur in context"
+        },
+        {
+          "pattern": "\\bjuutalain(?:en)?\\b(?=.*\\b(?:vittu|saatana|ahne))",
+          "severity": "high",
+          "description": "Juutalainen in antisemitic context"
+        },
+        {
+          "pattern": "\\bmongoli+\\b(?!a)",
+          "severity": "high",
+          "description": "Mongoli - ableist slur"
+        },
+        {
+          "pattern": "\\bvammainen\\b(?=.*\\b(?:vittu|saatana|perkele))",
+          "severity": "medium",
+          "description": "Disabled as insult"
+        },
+        {
+          "pattern": "\\bmamu+\\b(?=.*\\b(?:vittu|paska|takaisin))",
+          "severity": "high",
+          "description": "Mamu - immigrant slur in context"
+        },
+        {
+          "pattern": "\\bmaahantunkeutuja\\b",
+          "severity": "medium",
+          "description": "Maahantunkeutuja - invader (anti-immigrant)"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "\\b14[\\s/\\-]*88\\b",
+          "severity": "high",
+          "description": "1488 code"
+        },
+        {
+          "pattern": "\\bsuuri\\s*vaihto\\b",
+          "severity": "high",
+          "description": "Great replacement"
+        },
+        {
+          "pattern": "\\bsuomi\\s*suomalaisille\\b",
+          "severity": "high",
+          "description": "Finland for Finns"
+        },
+        {
+          "pattern": "\\bsieg\\s*heil\\b",
+          "severity": "high",
+          "description": "Sieg heil"
+        },
+        {
+          "pattern": "\\bheil\\s*hitler\\b",
+          "severity": "high",
+          "description": "Heil Hitler"
+        },
+        {
+          "pattern": "\\betninen\\s*puhdistus\\b",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "\\blopullinen\\s*ratkaisu\\b",
+          "severity": "high",
+          "description": "Final solution"
+        },
+        {
+          "pattern": "\\(\\(\\([^)]+\\)\\)\\)",
+          "severity": "high",
+          "description": "Triple parentheses"
+        },
+        {
+          "pattern": "\\bvalkoinen\\s*(?:valta|ylpeys|kansanmurha)\\b",
+          "severity": "high",
+          "description": "White power/pride/genocide"
+        },
+        {
+          "pattern": "\\bmaahanmuutto(?:invasio|kriisi)\\b",
+          "severity": "high",
+          "description": "Immigration invasion/crisis"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "\\braiskaus|raiskat[au]\\b",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "\\bpedofiili+\\b",
+          "severity": "high",
+          "description": "Pedophile"
+        },
+        {
+          "pattern": "\\bhuora+\\b",
+          "severity": "medium",
+          "description": "Whore"
+        },
+        {
+          "pattern": "\\bnussii?a\\b",
+          "severity": "medium",
+          "description": "Nussia - to fuck"
+        },
+        {
+          "pattern": "\\binsesti\\b",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "\\bnekrofilia\\b",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "\\beläimiin\\s*sekaantuminen\\b",
+          "severity": "high",
+          "description": "Bestiality"
+        },
+        {
+          "pattern": "\\brunkata\\b",
+          "severity": "low",
+          "description": "Runkata - masturbate"
+        },
+        {
+          "pattern": "\\bsuihinotto\\b",
+          "severity": "medium",
+          "description": "Blowjob"
+        },
+        {
+          "pattern": "\\bkikkukuva\\b",
+          "severity": "medium",
+          "description": "Dick pic"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "\\bholokausti\\b(?=.*\\b(?:vitsi|hauska|vale|koskaan))",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "\\bhitler\\b(?=.*\\b(?:oikeassa|sankari|hyvä|olisi))",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "\\btapa\\s*itsesi\\b",
+          "severity": "high",
+          "description": "Kill yourself"
+        },
+        {
+          "pattern": "\\bhirttäydy\\b",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "\\bkaasukammio\\b(?=.*\\b(?:vitsi|hauska|laittaa|lähettää))",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "\\bkansanmurha\\b(?=.*\\b(?:vitsi|hauska|ansaitsee))",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "\\bjuo\\s*(?:valkaisuainetta|myrkkyä)\\b",
+          "severity": "high",
+          "description": "Drink bleach/poison"
+        },
+        {
+          "pattern": "\\borjuus\\b(?=.*\\b(?:vitsi|hauska|takaisin|kaipaan))",
+          "severity": "high",
+          "description": "Slavery jokes"
+        },
+        {
+          "pattern": "\\bkouluampuminen\\b(?=.*\\b(?:vitsi|hauska|lol))",
+          "severity": "high",
+          "description": "School shooting jokes"
+        },
+        {
+          "pattern": "\\bkys\\b",
+          "severity": "high",
+          "description": "KYS"
+        }
+      ]
+    }
+  }
+}

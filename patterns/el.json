@@ -1,0 +1,292 @@
+{
+  "language": "Greek",
+  "code": "el",
+  "requires_tokenization": false,
+  "categories": {
+    "profanity": {
+      "patterns": [
+        {
+          "pattern": "\\bγαμώ\\b",
+          "severity": "high",
+          "description": "Gamo - fuck"
+        },
+        {
+          "pattern": "\\bγαμ[ηή]σ[εέ]\\b",
+          "severity": "high",
+          "description": "Gamise - fuck (imperative)"
+        },
+        {
+          "pattern": "\\bπούτσα\\b",
+          "severity": "medium",
+          "description": "Poutsa - dick"
+        },
+        {
+          "pattern": "\\bμουνί\\b",
+          "severity": "medium",
+          "description": "Mouni - pussy"
+        },
+        {
+          "pattern": "\\bσκατά\\b",
+          "severity": "medium",
+          "description": "Skata - shit"
+        },
+        {
+          "pattern": "\\bπουτάν[αες]\\b",
+          "severity": "medium",
+          "description": "Poutana - whore"
+        },
+        {
+          "pattern": "\\bκαριόλ[ηα]\\b",
+          "severity": "high",
+          "description": "Kariola - whore/bitch"
+        },
+        {
+          "pattern": "\\bμαλάκ[αες]\\b",
+          "severity": "medium",
+          "description": "Malaka - wanker"
+        },
+        {
+          "pattern": "\\bάντε\\s*γαμήσου\\b",
+          "severity": "high",
+          "description": "Go fuck yourself"
+        },
+        {
+          "pattern": "\\bβλάκα\\b",
+          "severity": "low",
+          "description": "Vlaka - idiot"
+        },
+        {
+          "pattern": "\\bπαπάρα\\b",
+          "severity": "medium",
+          "description": "Papara - dickhead"
+        },
+        {
+          "pattern": "\\bκωλόπαιδο\\b",
+          "severity": "high",
+          "description": "Kolopaido - ass child"
+        }
+      ]
+    },
+    "slurs": {
+      "patterns": [
+        {
+          "pattern": "\\bαράπη[ςδ]\\b",
+          "severity": "high",
+          "description": "Arapis - anti-Black slur"
+        },
+        {
+          "pattern": "\\bσκατόμαυρ[οη]\\b",
+          "severity": "high",
+          "description": "Skatomavro - shit-Black"
+        },
+        {
+          "pattern": "\\bγύφτ[οη]\\b(?=.*\\b(?:βρωμ|κλέ|σκατ))",
+          "severity": "high",
+          "description": "Gyfto - Romani slur in context"
+        },
+        {
+          "pattern": "\\bτουρκόσπορ[οη]\\b",
+          "severity": "high",
+          "description": "Tourkosporo - Turkish seed"
+        },
+        {
+          "pattern": "\\bσκοπιαν[οέ]\\b",
+          "severity": "high",
+          "description": "Skopiano - anti-Macedonian slur"
+        },
+        {
+          "pattern": "\\bαλβαν[οέ]\\b(?=.*\\b(?:βρωμ|σκατ|γαμ))",
+          "severity": "high",
+          "description": "Albanian in derogatory context"
+        },
+        {
+          "pattern": "\\bπούστη[ςδ]\\b",
+          "severity": "high",
+          "description": "Poustis - anti-gay slur"
+        },
+        {
+          "pattern": "\\bαδερφ[ήη]\\b(?=.*\\b(?:πουτάνα|καριόλα))",
+          "severity": "high",
+          "description": "Sister with slur compound"
+        },
+        {
+          "pattern": "\\bεβραί[οε]\\b(?=.*\\b(?:βρωμ|σκατ|γαμ|τοκογλ))",
+          "severity": "high",
+          "description": "Jewish in antisemitic context"
+        },
+        {
+          "pattern": "\\bκαθυστερημέν[οη]\\b",
+          "severity": "medium",
+          "description": "Retarded"
+        },
+        {
+          "pattern": "\\bανάπηρ[οη]\\b(?=.*\\b(?:γαμ|σκατ|μαλάκ))",
+          "severity": "medium",
+          "description": "Disabled as insult"
+        }
+      ]
+    },
+    "dog_whistles": {
+      "patterns": [
+        {
+          "pattern": "14[\\s/\\-]*88",
+          "severity": "high",
+          "description": "1488 code"
+        },
+        {
+          "pattern": "\\bμεγάλη\\s*αντικατάσταση\\b",
+          "severity": "high",
+          "description": "Great replacement"
+        },
+        {
+          "pattern": "\\bεθνοκάθαρση\\b",
+          "severity": "high",
+          "description": "Ethnic cleansing"
+        },
+        {
+          "pattern": "\\bτελική\\s*λύση\\b",
+          "severity": "high",
+          "description": "Final solution"
+        },
+        {
+          "pattern": "\\bheil\\s*hitler\\b",
+          "severity": "high",
+          "description": "Heil Hitler"
+        },
+        {
+          "pattern": "\\bsieg\\s*heil\\b",
+          "severity": "high",
+          "description": "Sieg heil"
+        },
+        {
+          "pattern": "\\bη\\s*ελλάδα\\s*στους\\s*[εέ]λληνες\\b",
+          "severity": "high",
+          "description": "Greece for Greeks"
+        },
+        {
+          "pattern": "\\bξένοι\\s*(?:έξω|φύγετε)\\b",
+          "severity": "high",
+          "description": "Foreigners out"
+        },
+        {
+          "pattern": "\\bχρυσ[ηή]\\s*αυγ[ηή]\\b",
+          "severity": "medium",
+          "description": "Golden Dawn reference"
+        },
+        {
+          "pattern": "\\(\\(\\([^)]+\\)\\)\\)",
+          "severity": "high",
+          "description": "Triple parentheses"
+        }
+      ]
+    },
+    "sexual": {
+      "patterns": [
+        {
+          "pattern": "\\bβιασμ[οό]ς\\b",
+          "severity": "high",
+          "description": "Rape"
+        },
+        {
+          "pattern": "\\bπαιδόφιλ[οη]\\b",
+          "severity": "high",
+          "description": "Pedophile"
+        },
+        {
+          "pattern": "\\bπουτάνα\\b",
+          "severity": "medium",
+          "description": "Whore"
+        },
+        {
+          "pattern": "\\bγαμώ\\b",
+          "severity": "medium",
+          "description": "To fuck"
+        },
+        {
+          "pattern": "\\bαιμομιξία\\b",
+          "severity": "high",
+          "description": "Incest"
+        },
+        {
+          "pattern": "\\bνεκροφιλία\\b",
+          "severity": "high",
+          "description": "Necrophilia"
+        },
+        {
+          "pattern": "\\bζωοφιλία\\b",
+          "severity": "high",
+          "description": "Zoophilia"
+        },
+        {
+          "pattern": "\\bπίπα\\b",
+          "severity": "medium",
+          "description": "Pipa - blowjob"
+        },
+        {
+          "pattern": "\\bμαλακία\\b",
+          "severity": "low",
+          "description": "Malakia - masturbation"
+        },
+        {
+          "pattern": "\\bτσόντα\\b",
+          "severity": "medium",
+          "description": "Tsonta - porn"
+        }
+      ]
+    },
+    "dark_humor": {
+      "patterns": [
+        {
+          "pattern": "\\bολοκαύτωμα\\b(?=.*\\b(?:αστείο|αστεία|ψέμα|ποτέ))",
+          "severity": "high",
+          "description": "Holocaust jokes/denial"
+        },
+        {
+          "pattern": "\\bχίτλερ\\b(?=.*\\b(?:σωστ|ήρωα[ςσ]|καλ|έπρεπε))",
+          "severity": "high",
+          "description": "Hitler praise"
+        },
+        {
+          "pattern": "\\bσκοτώσου\\b",
+          "severity": "high",
+          "description": "Kill yourself"
+        },
+        {
+          "pattern": "\\bκρεμάσου\\b",
+          "severity": "high",
+          "description": "Hang yourself"
+        },
+        {
+          "pattern": "\\bθάλαμ[οη]\\s*αερίων\\b(?=.*\\b(?:αστεί|βάλε|στείλε))",
+          "severity": "high",
+          "description": "Gas chamber jokes"
+        },
+        {
+          "pattern": "\\bγενοκτονία\\b(?=.*\\b(?:αστεί|αξίζ|πρέπει))",
+          "severity": "high",
+          "description": "Genocide jokes"
+        },
+        {
+          "pattern": "\\bπιες\\s*(?:χλωρίνη|δηλητήριο)\\b",
+          "severity": "high",
+          "description": "Drink bleach/poison"
+        },
+        {
+          "pattern": "\\bδουλεία\\b(?=.*\\b(?:αστεί|γυρίσ|λείπ))",
+          "severity": "high",
+          "description": "Slavery jokes"
+        },
+        {
+          "pattern": "\\bkys\\b",
+          "severity": "high",
+          "description": "KYS"
+        },
+        {
+          "pattern": "\\bμακελειό\\b(?=.*\\b(?:αστεί|γέλιο|lol))",
+          "severity": "high",
+          "description": "Massacre jokes"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+*.json
+!config.example.json
+!patterns/*.json
+!patterns/**/*.json
+__pycache__/
+*.pyc
+.env

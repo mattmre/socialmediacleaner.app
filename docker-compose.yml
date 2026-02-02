@@ -1,0 +1,55 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    restart: unless-stopped
+    networks:
+      - pipeline-net
+
+  opensearch:
+    image: opensearchproject/opensearch:2.17.1
+    container_name: opensearch
+    environment:
+      - discovery.type=single-node
+      - DISABLE_SECURITY_PLUGIN=true
+      - OPENSEARCH_JAVA_OPTS=-Xms512m -Xmx512m
+    ports:
+      - "9200:9200"
+      - "9600:9600"
+    volumes:
+      - opensearch_data:/usr/share/opensearch/data
+    restart: unless-stopped
+    networks:
+      - pipeline-net
+
+  pipeline:
+    build: .
+    container_name: tweet-pipeline
+    volumes:
+      - .:/app
+    env_file:
+      - .env
+    depends_on:
+      - ollama
+      - opensearch
+    networks:
+      - pipeline-net
+
+volumes:
+  ollama_data:
+  opensearch_data:
+
+networks:
+  pipeline-net:
+    driver: bridge
